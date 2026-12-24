@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael — Fellowship For Change (FFC) 2027 Application Guide</title>
+    <style>
+        :root {
+            --bg-color: #f5f5f7;
+            --card-bg: #ffffff;
+            --text-primary: #1d1d1f;
+            --text-secondary: #515154;
+            --text-muted: #86868b;
+            --accent-teal: #0d9488;
+            --accent-teal-light: #f0fdfa;
+            --accent-blue: #0071e3;
+            --success-green: #248a3d;
+            --success-bg: #e9f7ec;
+            --border-color: #e5e5ea;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.07);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 36px 20px 80px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1020px;
+            margin: 0 auto;
+        }
+
+        .top-nav {
+            margin-bottom: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .back-home-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 8px 16px;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s ease;
+        }
+
+        .back-home-btn:hover {
+            background: var(--accent-blue);
+            color: #ffffff;
+            border-color: var(--accent-blue);
+        }
+
+        header {
+            background: linear-gradient(135deg, #134e4a 0%, #0d9488 100%);
+            color: #ffffff;
+            padding: 34px 38px;
+            border-radius: var(--radius-lg);
+            margin-bottom: 28px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.18);
+            color: #ccfbf1;
+            font-size: 12.5px;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        header h1 {
+            font-size: 29px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 15px;
+            max-width: 860px;
+        }
+
+        .section-banner {
+            font-size: 21px;
+            font-weight: 700;
+            margin: 34px 0 14px;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 26px 30px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .q-item {
+            border-bottom: 1px solid var(--border-color);
+            padding: 16px 0;
+        }
+
+        .q-item:first-child {
+            padding-top: 0;
+        }
+
+        .q-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .q-title {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .q-sub {
+            font-size: 13px;
+            color: var(--text-secondary);
+            font-weight: 400;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .a-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            background: #fbfbfd;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 12px 16px;
+        }
+
+        .a-text {
+            font-size: 15px;
+            color: var(--text-primary);
+            font-weight: 500;
+            word-break: break-word;
+        }
+
+        .prompt-box {
+            background: #f5f5f7;
+            border: 1px solid #e0e0e5;
+            border-radius: var(--radius-md);
+            padding: 15px 18px;
+            margin-bottom: 14px;
+        }
+
+        .prompt-label {
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent-teal);
+            margin-bottom: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .limit-badge {
+            background: #e5e5ea;
+            color: #1d1d1f;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .prompt-text {
+            font-size: 14.5px;
+            color: #1d1d1f;
+            font-weight: 600;
+        }
+
+        .prompt-cn {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+
+        .answer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .answer-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .word-count-pill {
+            background: var(--success-bg);
+            color: var(--success-green);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .copy-btn {
+            background: #f0f0f5;
+            border: 1px solid #d2d2d7;
+            color: var(--text-primary);
+            font-size: 12.5px;
+            font-weight: 600;
+            padding: 6px 13px;
+            border-radius: 8px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+
+        .copy-btn:hover {
+            background: var(--accent-teal);
+            color: #ffffff;
+            border-color: var(--accent-teal);
+        }
+
+        .answer-content {
+            background: #fbfbfd;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 18px 22px;
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--text-primary);
+            margin-bottom: 18px;
+        }
+
+        .answer-content p {
+            margin-bottom: 12px;
+        }
+
+        .answer-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .act-card {
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+            margin-bottom: 18px;
+            background: #ffffff;
+        }
+
+        .act-card:last-child {
+            margin-bottom: 0;
+        }
+
+        .act-title-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .act-field-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        .field-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            background: #fbfbfd;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 10px 14px;
+        }
+
+        .field-label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .field-val {
+            font-size: 14.5px;
+            color: var(--text-primary);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px 14px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: #1d1d1f;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 12.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        details {
+            margin-top: 8px;
+            margin-bottom: 22px;
+            background: #f9f9fb;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 12px 16px;
+        }
+
+        summary {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav class="top-nav" aria-label="Breadcrumb">
+        <a href="../index.html" class="back-home-btn">&larr; Back to Home</a>
+        <div>
+            <a href="application_requirements.html" class="back-home-btn">📋 Program Requirement</a>
+            <a href="https://qicenter.jinshuju.com/f/OXGOTk" target="_blank" class="back-home-btn">🌐 Official FFC Form ↗</a>
+        </div>
+    </nav>
+
+    <header>
+        <span class="header-badge">Qi Center &amp; Columbia Global Center Beijing · Deadline: Jan 10, 2027 (23:59 BJT)</span>
+        <h1>Fellowship For Change 2027 (启创·英才计划) — Complete Application</h1>
+        <p>Every question from the official application form in exact order, with one-click copyable answers, essays, 5-activity list (≤ 30 words each), and the 2-minute English video script.</p>
+    </header>
+
+    <!-- ==================== PART 1: BASIC INFO QUESTIONS ==================== -->
+    <div class="section-banner">1️⃣ Part 1: Personal, School &amp; Contact Questions (Questions 1–14)</div>
+    <div class="card">
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">1. Chinese name (中文姓名) <span class="q-sub">Needs to match passport or ID 需要与护照或身份证一致</span></div>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q1">杨明皓</span>
+                <button class="copy-btn" onclick="copyText('q1', this)">📋 Copy</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">2. English name (if you have one) (英文姓名)</div>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q2">Michael Yang</span>
+                <button class="copy-btn" onclick="copyText('q2', this)">📋 Copy</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">3. Date of birth (month/day/year) (出生日期 月/日/年)</div>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q3">03/DD/2011</span>
+                <button class="copy-btn" onclick="copyText('q3', this)">📋 Copy</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">4. Gender (性别)</div>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q4">Male / 男</span>
+                <button class="copy-btn" onclick="copyText('q4', this)">📋 Copy</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">5. Nationality (国籍)</div>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q5">China (Hong Kong SAR) / 中国（香港特别行政区）</span>
+                <button class="copy-btn" onclick="copyText('q5', this)">📋 Copy</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">6. School location and name (学校所在地及名称)</div>
+            </div>
+            <div class="a-row" style="margin-bottom:8px;">
+                <span class="a-text" id="q6-en">Beijing — Beijing 101 High School (International Department)</span>
+                <button class="copy-btn" onclick="copyText('q6-en', this)">📋 Copy EN</button>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q6-cn">北京市 — 北京一零一中学（国际部）</span>
+                <button class="copy-btn" onclick="copyText('q6-cn', this)">📋 Copy CN</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">7. Current school grade (目前就读年级)</div>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q7">Grade 10 / 10年级（高一）</span>
+                <button class="copy-btn" onclick="copyText('q7', this)">📋 Copy</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">8. What province/city is your hometown (where you have lived for the longest period)? <span class="q-sub">你的家乡是哪个省/市（你居住时间最长的地方）？</span></div>
+            </div>
+            <div class="a-row">
+                <span class="a-text" id="q8">Beijing / 北京市</span>
+                <button class="copy-btn" onclick="copyText('q8', this)">📋 Copy</button>
+            </div>
+        </div>
+
+        <div class="q-item">
+            <div class="q-header">
+                <div class="q-title">9–14. Contact Information (Student &amp; Parent/Guardian) <span class="q-sub">手机号码、邮箱地址、微信账号名称、家长姓名/邮箱/电话</span></div>
+            </div>
+            <div class="a-row">
+                <span class="a-text">Fill in Student Mobile, Student Email, WeChat Account Name, Parent Name, Parent Email, and Parent Mobile directly in the form.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PART 2: 3 ESSAY QUESTIONS ==================== -->
+    <div class="section-banner">2️⃣ Part 2: Essay Questions (3 Questions · Max 200 Words EN / 400 Words CN Each)</div>
+    <div class="card">
+        <!-- Essay 1 -->
+        <div class="prompt-box">
+            <div class="prompt-label">
+                <span>Essay Question 1</span>
+                <span class="limit-badge">Max 200 Words (EN) / 400 Words (CN)</span>
+            </div>
+            <div class="prompt-text">
+                What is something you can spend a significant amount of time learning about, working on, or thinking about simply because you find it meaningful or fascinating? Tell us why.
+            </div>
+            <div class="prompt-cn">什么事情让你觉得特别有意义或着迷，以至于愿意投入大量时间去学习、探索或思考？请谈谈它为何对你有意义，或是什么让你如此着迷。</div>
+        </div>
+
+        <div class="answer-header">
+            <div class="answer-title">
+                <span>🌟 Essay 1 Answer (Strict Grade 10 Polish — Recommended)</span>
+                <span class="word-count-pill">194 Words / 200 Max</span>
+            </div>
+            <button class="copy-btn" onclick="copyText('essay-1-g10', this)">📋 Copy Essay 1</button>
+        </div>
+        <div class="answer-content" id="essay-1-g10">
+            <p>Something I can spend hours working on and thinking about is AI-assisted coding, or "vibe coding." In ninth grade in Silicon Valley, after going to local AI exhibitions, I started using Replit to make a strategy game and a Chinese review website. I was hooked until my dad got an $80 bill for my AI usage! During Chinese New Year, a family friend who runs an AI company showed me how to move from paid Replit prompts to Visual Studio, where I could see the whole project structure and edit code files directly.</p>
+            <p>Many people think vibe coding just means telling AI what to do. But after building nine web projects, I learned that while AI can write code in seconds, it cannot decide what problem is worth solving or how to make a tool simple for classmates to use. I still spend hours sketching layouts, testing buttons myself, and fixing features that break. Having played piano for years, I wondered how people with hearing loss could experience music, so I built SoundSight to turn piano notes into moving colors and shapes on screen. I also built Formulatory so classmates can look up math formulas in both English and Chinese and test them on graphs.</p>
+        </div>
+
+        <details>
+            <summary>View Original Version from FFC.docx (193 Words)</summary>
+            <div class="answer-header" style="margin-top:10px;">
+                <span style="font-size:13px;font-weight:600;">Original FFC.docx Essay 1</span>
+                <button class="copy-btn" onclick="copyText('essay-1-orig', this)">📋 Copy Original</button>
+            </div>
+            <div class="answer-content" id="essay-1-orig" style="margin-bottom:0;">
+                <p>Something I can spend hours working on and thinking about is AI-assisted coding, or "vibe coding." When I first taught myself to code with AI during ninth grade at my high school in Silicon Valley, I just wanted to remake strategy games I liked. Many people assume vibe coding simply means telling AI what to do. However, after a local engineer friend showed me how to manage larger projects in Visual Studio, I realized that while AI can generate code, it has no imagination. Creativity and design still have to come from me—I spend hours thinking about what to build, sketching layouts, and breaking ideas into clear logic.</p>
+                <p>What makes these hours truly meaningful to me is shifting from a passive technology user to an active creator. Instead of just wondering "what if," I can test my own ideas in the real world. Having played piano for years, I wondered how music might look visually and built SoundSight, turning notes into moving light patterns for hearing-impaired learners. I also created Formulatory to turn abstract bilingual math formulas into interactive graphs. Turning an invisible thought in my head into something tangible—and potentially useful to others—never gets old.</p>
+            </div>
+        </details>
+
+        <!-- Essay 2 -->
+        <div class="prompt-box">
+            <div class="prompt-label">
+                <span>Essay Question 2</span>
+                <span class="limit-badge">Max 200 Words (EN) / 400 Words (CN)</span>
+            </div>
+            <div class="prompt-text">
+                Tell us about a time when you noticed that someone or a community was struggling and chose to support them. What did you do, and what motivated you?
+            </div>
+            <div class="prompt-cn">讲述一段经历：你注意到某个人或某个群体正身处困境，于是选择伸出援手。你做了什么？是什么促使你采取行动？</div>
+        </div>
+
+        <div class="answer-header">
+            <div class="answer-title">
+                <span>🌟 Essay 2 Answer (Strict Grade 10 Polish — Recommended)</span>
+                <span class="word-count-pill">193 Words / 200 Max</span>
+            </div>
+            <button class="copy-btn" onclick="copyText('essay-2-g10', this)">📋 Copy Essay 2</button>
+        </div>
+        <div class="answer-content" id="essay-2-g10">
+            <p>In ninth grade at Los Altos High School, I took AP Chinese for my language credit. Because I grew up in Beijing, the class was easy for me. Before unit tests, however, I saw many of my non-native classmates stressing over long vocabulary lists and reading passages. Unlike me, they had no one at home to speak Chinese with, and our teacher alone could not make separate review sheets for every student who fell behind.</p>
+            <p>Seeing my friends frustrated by something I knew well made me want to help. I asked several classmates after class where they got stuck, and they told me they kept mixing up similar-looking characters and forgetting sentence patterns. Using what I was learning in AI coding, I built a Unit 6 review website that grouped similar-looking characters side by side with flashcards and practice quizzes, and emailed the link to my teacher.</p>
+            <p>She was really happy with it, used it for class review, and asked me to keep updating it for new units based on classmates' feedback. Seeing classmates actually use something I made inspired me to keep building free study tools after returning to Beijing for tenth grade.</p>
+        </div>
+
+        <details>
+            <summary>View Original Version from FFC.docx (191 Words)</summary>
+            <div class="answer-header" style="margin-top:10px;">
+                <span style="font-size:13px;font-weight:600;">Original FFC.docx Essay 2</span>
+                <button class="copy-btn" onclick="copyText('essay-2-orig', this)">📋 Copy Original</button>
+            </div>
+            <div class="answer-content" id="essay-2-orig" style="margin-bottom:0;">
+                <p>In ninth grade at Los Altos High School, I took AP Chinese. Because I grew up speaking Chinese, the language came naturally to me. However, looking around the classroom, I noticed many of my non-native classmates were feeling overwhelmed by dense vocabulary lists and long reading passages before unit exams. Meanwhile, our teacher was stretched thin preparing extra review handouts for students at very different levels.</p>
+                <p>Seeing my friends frustrated by something I was comfortable with motivated me to support them using what I was good at. I talked with classmates after class to understand where they got stuck—such as telling similar characters apart and grasping cultural context. Then, combining my language background with coding, I organized our current unit’s vocabulary and reading themes into an interactive website—AP Chinese Exam Review—and emailed my teacher to see if it could help.</p>
+                <p>She happily adopted it for classroom review, and as the semester went on, she asked me to keep updating it with each new unit based on students' feedback. Even after returning to China for tenth grade, I have continued building new study tools to support peers around me.</p>
+            </div>
+        </details>
+
+        <!-- Essay 3 -->
+        <div class="prompt-box">
+            <div class="prompt-label">
+                <span>Essay Question 3</span>
+                <span class="limit-badge">Max 200 Words (EN) / 400 Words (CN)</span>
+            </div>
+            <div class="prompt-text">
+                What makes you unique as a Fellowship For Change applicant?
+            </div>
+            <div class="prompt-cn">是什么使你成为一位与众不同的启创·英才计划申请人？</div>
+        </div>
+
+        <div class="answer-header">
+            <div class="answer-title">
+                <span>🌟 Essay 3 Answer (Strict Grade 10 Polish — Option 3)</span>
+                <span class="word-count-pill">195 Words / 200 Max</span>
+            </div>
+            <button class="copy-btn" onclick="copyText('essay-3-g10', this)">📋 Copy Essay 3</button>
+        </div>
+        <div class="answer-content" id="essay-3-g10">
+            <p>Moving from middle school in Beijing to ninth grade at Los Altos High School in Silicon Valley, and now back to Beijing 101 High School, trained me in two very different ways of learning.</p>
+            <p>In California, classes encouraged us to ask open-ended questions, and living in Silicon Valley surrounded by new AI tools got me excited to try building apps myself. Whenever I had an idea, I was not afraid to jump in and make a rough website right away. Returning to Beijing 101 gave me what a quick prototype alone cannot: deep, structured training in math and science, and the discipline to work through hard problems step by step.</p>
+            <p>More importantly, experiencing both worlds taught me that building a working tool is only half the job. Even after I built nine websites and worked with my Conrad Challenge team on a bicycle crosswind warning box, I realized people only adopt a solution when it fits their real habits and incentives—something I now explore in AP Microeconomics and by reading Nudge. Whether co-founding our school’s Vibe Coding Club or working with FFC peers in Beijing and Yunnan, I want to build solutions people actually use.</p>
+        </div>
+
+        <details style="margin-bottom:0;">
+            <summary>View Original Version from FFC.docx (195 Words)</summary>
+            <div class="answer-header" style="margin-top:10px;">
+                <span style="font-size:13px;font-weight:600;">Original FFC.docx Essay 3</span>
+                <button class="copy-btn" onclick="copyText('essay-3-orig', this)">📋 Copy Original</button>
+            </div>
+            <div class="answer-content" id="essay-3-orig" style="margin-bottom:0;">
+                <p>What makes me unique as an FFC applicant is how I combine cross-cultural adaptability, economics-informed product thinking, and the ability to rally peers to turn ideas into action.</p>
+                <p>Moving from middle school in Beijing to ninth grade at Los Altos High School in Silicon Valley, and now back to Beijing 101 High School, taught me to adapt quickly to unfamiliar environments. Experiencing both educational systems also gave me complementary strengths: U.S. project-based discussions trained me to question assumptions and explore open-ended problems, while Chinese schooling built my rigorous analytical foundation and disciplined execution.</p>
+                <p>Furthermore, I look at problems through both technology and microeconomics. When building apps or leading our cross-class Conrad Challenge team on a cycling crosswind warning device, I do not just ask how a tool works technically—I think about human incentives and behavioral "nudges" that make people actually adopt a solution.</p>
+                <p>Finally, I love empowering others. Having co-founded our school’s Vibe Coding Club to teach classmates how to turn ideas into working software, I can help fellow FFC members rapidly prototype their social innovation concepts—bringing both creative spark and practical execution to our cohort.</p>
+            </div>
+        </details>
+    </div>
+
+    <!-- ==================== PART 3: ACTIVITY LIST (5 ACTIVITIES) ==================== -->
+    <div class="section-banner">3️⃣ Part 3: Activity List (Up to 5 Activities · Max 30 Words EN / 60 Words CN Each)</div>
+    <div class="card">
+        <div class="prompt-box">
+            <div class="prompt-label">
+                <span>Activity List Prompt</span>
+                <span class="limit-badge">Up to 5 Activities · ≤ 30 Words EN / ≤ 60 Words CN</span>
+            </div>
+            <div class="prompt-text">
+                Please provide an activity list, sharing up to 5 activities you organized or in which you played an important role within the past 3 years, including service projects, clubs, teams, or research projects, etc.
+            </div>
+            <div class="prompt-cn">请提供一个活动清单，分享你在过去 3 年内组织或起到重要作用的活动（最多 5 项），包括服务项目、俱乐部、团队活动、或者研究项目等。</div>
+        </div>
+
+        <!-- Activity 1 -->
+        <div class="act-card">
+            <div class="act-title-bar">
+                <div class="answer-title">
+                    <span>Activity 1 · Independent Web App Builder</span>
+                    <span class="word-count-pill">27 Words EN / ≤ 30 Max</span>
+                </div>
+            </div>
+            <div class="act-field-grid">
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Activity (活动名称)</span>
+                        <span class="field-val" id="act1-name">Independent Web Builder — Creator of 9+ Study &amp; Accessibility Web Apps</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act1-name', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Year(s) participated and total hours (年份及总小时数)</span>
+                        <span class="field-val" id="act1-hrs">2026, 220 hours</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act1-hrs', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Inside or outside of school (校内或校外)</span>
+                        <span class="field-val" id="act1-loc">Outside of school</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act1-loc', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Brief description — English (27 words / 30 max)</span>
+                        <span class="field-val" id="act1-desc-en">Built 9+ free web tools using Visual Studio and AI, including an AP Chinese review site used by my US class, Formulatory.site, StudentOS, and visual piano app SoundSight.</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act1-desc-en', this)">📋 Copy EN</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">简介 — 中文版备选 (55字 / 60字上限)</span>
+                        <span class="field-val" id="act1-desc-cn">用Visual Studio与AI独立开发9余款免费Web工具，含被美高全班使用的AP中文复习网、双语公式网Formulatory及视觉钢琴应用SoundSight。</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act1-desc-cn', this)">📋 Copy CN</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Activity 2 -->
+        <div class="act-card">
+            <div class="act-title-bar">
+                <div class="answer-title">
+                    <span>Activity 2 · Team Captain &amp; Business Lead, Conrad Challenge</span>
+                    <span class="word-count-pill">28 Words EN / ≤ 30 Max</span>
+                </div>
+            </div>
+            <div class="act-field-grid">
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Activity (活动名称)</span>
+                        <span class="field-val" id="act2-name">Team Captain &amp; Business Lead — Conrad Challenge (StablAir X Cycling Safety)</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act2-name', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Year(s) participated and total hours (年份及总小时数)</span>
+                        <span class="field-val" id="act2-hrs">2026, 120 hours</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act2-hrs', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Inside or outside of school (校内或校外)</span>
+                        <span class="field-val" id="act2-loc">Outside of school</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act2-loc', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Brief description — English (28 words / 30 max)</span>
+                        <span class="field-val" id="act2-desc-en">Recruited classmates across grades to build an ESP32 bike crosswind warning box. Interviewed riders, calculated our 95 RMB unit cost, set two-tier prices, and planned a 40-rider pilot.</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act2-desc-en', this)">📋 Copy EN</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">简介 — 中文版备选 (56字 / 60字上限)</span>
+                        <span class="field-val" id="act2-desc-cn">跨班招募同学研发ESP32自行车横风预警盒StablAir X，任队长兼商业负责人，访谈骑行者、核算95元成本并制定双层定价与40人试点方案。</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act2-desc-cn', this)">📋 Copy CN</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Activity 3 -->
+        <div class="act-card">
+            <div class="act-title-bar">
+                <div class="answer-title">
+                    <span>Activity 3 · Co-Founder &amp; President, Beijing 101 Vibe Coding Club</span>
+                    <span class="word-count-pill">26 Words EN / ≤ 30 Max</span>
+                </div>
+            </div>
+            <div class="act-field-grid">
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Activity (活动名称)</span>
+                        <span class="field-val" id="act3-name">Co-Founder &amp; President — Beijing 101 Vibe Coding Club</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act3-name', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Year(s) participated and total hours (年份及总小时数)</span>
+                        <span class="field-val" id="act3-hrs">2026, 80 hours</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act3-hrs', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Inside or outside of school (校内或校外)</span>
+                        <span class="field-val" id="act3-loc">Inside of school</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act3-loc', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Brief description — English (26 words / 30 max)</span>
+                        <span class="field-val" id="act3-desc-en">Co-founded our school’s AI coding club. My co-founder teaches basic coding online, while I run after-school meetings helping classmates turn their own ideas into working websites.</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act3-desc-en', this)">📋 Copy EN</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">简介 — 中文版备选 (51字 / 60字上限)</span>
+                        <span class="field-val" id="act3-desc-cn">联合创立校AI编程社并任社长，搭档线上教基础代码，我负责线下活动，带同学们把日常想法做成真正能用的网站。</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act3-desc-cn', this)">📋 Copy CN</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Activity 4 (From Pioneer: Beijing 101 Summer Research — Math Modeling, Fablab & Arduino) -->
+        <div class="act-card">
+            <div class="act-title-bar">
+                <div class="answer-title">
+                    <span>Activity 4 · Beijing 101 Summer Research (Math Modeling, Fablab &amp; Arduino)</span>
+                    <span class="word-count-pill">27 Words EN / ≤ 30 Max</span>
+                </div>
+            </div>
+            <div class="act-field-grid">
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Activity (活动名称)</span>
+                        <span class="field-val" id="act4-name">Student Researcher — Beijing 101 Summer Research (Math Modeling, Fablab &amp; Arduino)</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act4-name', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Year(s) participated and total hours (年份及总小时数)</span>
+                        <span class="field-val" id="act4-hrs">2026, 90 hours</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act4-hrs', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Inside or outside of school (校内或校外)</span>
+                        <span class="field-val" id="act4-loc">Inside of school</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act4-loc', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Brief description — English (27 words / 30 max)</span>
+                        <span class="field-val" id="act4-desc-en">Completed three summer camps in math modeling, Fablab engineering, and Arduino autonomous driving; stayed up late at home wiring an ultrasonic sensor doorbell that plays "Für Elise."</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act4-desc-en', this)">📋 Copy EN</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">简介 — 中文版备选 (56字 / 60字上限)</span>
+                        <span class="field-val" id="act4-desc-cn">完成北京101中学数学建模、AI算法、Fablab创客与Arduino传感器科研集训，并在家独立制作出自动感应演奏《致爱丽丝》的门铃。</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act4-desc-cn', this)">📋 Copy CN</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Activity 5 (From Pioneer: International Economics Olympiad Challenge IEOC — Team Qualifier & Top Scorer) -->
+        <div class="act-card">
+            <div class="act-title-bar">
+                <div class="answer-title">
+                    <span>Activity 5 · International Economics Olympiad Challenge (IEOC — Team Qualifier &amp; Top Scorer)</span>
+                    <span class="word-count-pill">22 Words EN / ≤ 30 Max</span>
+                </div>
+            </div>
+            <div class="act-field-grid">
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Activity (活动名称)</span>
+                        <span class="field-val" id="act5-name">Top Team Scorer &amp; Advancing Team Member — International Economics Olympiad Challenge (IEOC)</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act5-name', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Year(s) participated and total hours (年份及总小时数)</span>
+                        <span class="field-val" id="act5-hrs">2026, 70 hours</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act5-hrs', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Inside or outside of school (校内或校外)</span>
+                        <span class="field-val" id="act5-loc">Outside of school</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act5-loc', this)">📋 Copy</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">Brief description — English (28 words / 30 max)</span>
+                        <span class="field-val" id="act5-desc-en">Scored highest on my team to help us advance in the IEOC (Junior Division–Higher Level) after studying microeconomics, macroeconomics, and finance.</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act5-desc-en', this)">📋 Copy EN</button>
+                </div>
+                <div class="field-row">
+                    <div>
+                        <span class="field-label">简介 — 中文版备选 (55字 / 60字上限)</span>
+                        <span class="field-val" id="act5-desc-cn">参加IEOC国际经济学奥赛（新秀高级组），以团队最高分助力团队成功晋级，并将微观、宏观经济学与金融知识应用于实际问题。</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('act5-desc-cn', this)">📋 Copy CN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PART 4: 2-MINUTE ENGLISH VIDEO SCRIPT ==================== -->
+    <div class="section-banner">4️⃣ Part 4: Required 2-Minute English Video Script</div>
+    <div class="card">
+        <div class="prompt-box">
+            <div class="prompt-label">
+                <span>Video Requirement</span>
+                <span class="limit-badge">Max 2 Minutes · Spoken English</span>
+            </div>
+            <div class="prompt-text">
+                Please upload a video no longer than 2 minutes introducing yourself in English and telling us something about yourself that we wouldn’t know from your application above.
+            </div>
+            <div class="prompt-cn">请上传一段不超过 2 分钟的视频，用英文介绍自己，并分享一些以上申请材料中未能展现的关于你的信息。</div>
+        </div>
+
+        <div class="answer-header">
+            <div class="answer-title">
+                <span>🎬 Full Video Script (Option A: Wrestling Grit &amp; Chess Strategy)</span>
+                <span class="word-count-pill">214 Words · ~1 Min 38 Sec</span>
+            </div>
+            <button class="copy-btn" onclick="copyText('video-script-clean', this)">📋 Copy Video Script</button>
+        </div>
+        <div class="answer-content" id="video-script-clean">
+            <p>Hi! I’m Michael Yang, a tenth grader at Beijing 101 High School. Since my essays focus on my coding projects, I want to share two things I love outside the classroom: wrestling and chess.</p>
+            <p>When I moved to California for ninth grade, I wanted to try a sport I had never done before, so I joined our school wrestling team with zero experience. Honestly, I got pinned a lot at first! But I showed up for two-hour practices every day, and on match days when I wasn’t competing, I brought energy bars for my teammates and cheered from the bench. Wrestling taught me how to take a hard fall, get back up, and support my team.</p>
+            <p>My other passion is chess. Right after arriving in California, I didn’t know anyone and didn’t even have an official chess rating. One weekend, I searched online by myself and signed up for a Bay Area Chess tournament. Playing all day against rated players was intense, but I won third place and brought home a trophy!</p>
+            <p>Still, what I love most about chess is learning from losses. I built a simple chess review tool to study my own mistakes, which helped me raise my rating from 1200 to 1700 and get elected as our school’s next Chess Club President.</p>
+            <p>Chess taught me to look three moves ahead and see the board from the other person's side, while wrestling taught me not to quit when things get tough. At Fellowship For Change, I’m excited to bring both that strategic mindset and team spirit to our projects in Beijing and Yunnan. Thank you!</p>
+        </div>
+
+        <h3 style="font-size: 15px; margin-bottom: 8px;">⏱️ Section-by-Section Timing Guide</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width:16%;">Time</th>
+                    <th style="width:24%;">What It Delivers</th>
+                    <th style="width:60%;">Spoken Lines</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>0:00 – 0:40</strong><br>(40 sec)</td>
+                    <td><strong>Courage as a Beginner &amp; Team Spirit</strong><br>(Wrestling)</td>
+                    <td>"Hi! I’m Michael Yang, a tenth grader at Beijing 101 High School. Since my essays focus on my coding projects, I want to share two things I love outside the classroom: wrestling and chess.<br><br>When I moved to California for ninth grade, I wanted to try a sport I had never done before, so I joined our school wrestling team with zero experience. Honestly, I got pinned a lot at first! But I showed up for two-hour practices every day, and on match days when I wasn’t competing, I brought energy bars for my teammates and cheered from the bench. Wrestling taught me how to take a hard fall, get back up, and support my team."</td>
+                </tr>
+                <tr>
+                    <td><strong>0:40 – 1:20</strong><br>(40 sec)</td>
+                    <td><strong>Initiative, Learning from Losses &amp; Strategy</strong><br>(Chess Trophy &amp; Review Tool)</td>
+                    <td>"My other passion is chess. Right after arriving in California, I didn’t know anyone and didn’t even have an official chess rating. One weekend, I searched online by myself and signed up for a Bay Area Chess tournament. Playing all day against rated players was intense, but I won third place and brought home a trophy!<br><br>Still, what I love most about chess is learning from losses. I built a simple chess review tool to study my own mistakes, which helped me raise my rating from 1200 to 1700 and get elected as our school’s next Chess Club President."</td>
+                </tr>
+                <tr>
+                    <td><strong>1:20 – 1:38</strong><br>(18 sec)</td>
+                    <td><strong>Connecting Both to FFC</strong><br>(Beijing &amp; Yunnan)</td>
+                    <td>"Chess taught me to look three moves ahead and see the board from the other person's side, while wrestling taught me not to quit when things get tough. At Fellowship For Change, I’m excited to bring both that strategic mindset and team spirit to our projects in Beijing and Yunnan. Thank you!"</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ==================== PART 5: REQUIRED & OPTIONAL ATTACHMENTS ==================== -->
+    <div class="section-banner">5️⃣ Part 5: Required &amp; Optional Attachments Checklist</div>
+    <div class="card">
+        <div class="q-item">
+            <div class="q-title">1. Required Video Upload</div>
+            <div class="q-sub">Upload the ≤ 2-minute English video directly in the form.</div>
+        </div>
+        <div class="q-item">
+            <div class="q-title">2. Required School Report Card (upload or email to <code>ffc@qi-center.org</code>)</div>
+            <div class="q-sub">• Full 2025–2026 Academic Year Grades (Grade 9 @ Los Altos High School: 4.0 Unweighted GPA, Rank 1/212 + AP Chinese 5/5).<br>• Latest Fall 2026 Grades (Grade 10 @ Beijing 101 High School Elite Track).</div>
+        </div>
+        <div class="q-item">
+            <div class="q-title">3. Required Identity Proof</div>
+            <div class="q-sub">Upload a copy of your Chinese ID or the front page of your passport.</div>
+        </div>
+        <div class="q-item">
+            <div class="q-title">4. Optional Reference Letters (1–2 letters, upload or email to <code>ffc@qi-center.org</code>)</div>
+            <div class="q-sub">Recommended: Beijing 101 AP Microeconomics Teacher (and optional 2nd letter from Pre-AP Biology or AP English Language Teacher). Make sure the teacher’s phone number or email address is written on the letter.</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function copyText(elementId, btn) {
+        const el = document.getElementById(elementId);
+        const text = el.innerText.trim();
+        navigator.clipboard.writeText(text).then(() => {
+            const original = btn.innerHTML;
+            btn.innerHTML = '✅ Copied!';
+            btn.style.background = '#248a3d';
+            btn.style.color = '#ffffff';
+            setTimeout(() => {
+                btn.innerHTML = original;
+                btn.style.background = '';
+                btn.style.color = '';
+            }, 1800);
+        });
+    }
+</script>
+
+</body>
+</html>

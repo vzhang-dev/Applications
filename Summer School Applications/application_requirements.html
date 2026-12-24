@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fellowship For Change (FFC) 2027 — Program Requirement</title>
+    <style>
+        :root {
+            --bg-color: #f5f5f7;
+            --card-bg: #ffffff;
+            --text-primary: #1d1d1f;
+            --text-secondary: #515154;
+            --text-muted: #86868b;
+            --accent-blue: #0071e3;
+            --border-color: #e5e5ea;
+            --ffc-teal: #0d9488;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.55;
+            padding: 32px 20px 60px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb-nav {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .breadcrumb-nav a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 6px 14px;
+            background: #ffffff;
+            border-radius: 999px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .breadcrumb-nav a:hover {
+            background: #e8e8ed;
+            transform: translateY(-1px);
+        }
+
+        .breadcrumb-sep {
+            color: var(--text-muted);
+            font-size: 13px;
+            user-select: none;
+        }
+
+        .breadcrumb-current {
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        header {
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-bottom: 6px;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        .table-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 920px;
+        }
+
+        thead th {
+            background: #1d1d1f;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 13.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            padding: 16px 18px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        tbody td {
+            padding: 20px 18px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+            font-size: 14.5px;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .col-program { width: 24%; }
+        .col-deadline { width: 15%; }
+        .col-essay { width: 33%; }
+        .col-docs { width: 28%; }
+
+        .prog-name {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .prog-badge {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 3px 9px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            color: #fff;
+            background: var(--ffc-teal);
+        }
+
+        .deadline-box {
+            display: inline-block;
+            background: #fff8f0;
+            border: 1px solid #ffd8a8;
+            color: #c93400;
+            font-weight: 600;
+            font-size: 13px;
+            padding: 5px 10px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+
+        .essay-block {
+            background: #f8f9fa;
+            border-left: 3px solid var(--accent-blue);
+            padding: 10px 12px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 10px;
+            font-size: 13.8px;
+        }
+
+        .essay-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .essay-label {
+            font-weight: 700;
+            font-size: 12.5px;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .word-limit {
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #6e6e73;
+            background: #e8e8ed;
+            padding: 2px 7px;
+            border-radius: 4px;
+        }
+
+        .doc-list {
+            padding-left: 18px;
+        }
+
+        .doc-list li {
+            margin-bottom: 8px;
+        }
+
+        .doc-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .action-link {
+            display: inline-block;
+            margin-top: 8px;
+            margin-right: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--accent-blue);
+            text-decoration: none;
+        }
+
+        .action-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="../index.html">← Back to Home</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <a href="FFC_2027_Application_Guide.html">← Back to FFC Application</a>
+        <span class="breadcrumb-sep">&gt;</span>
+        <span class="breadcrumb-current">FFC Program Requirement</span>
+    </nav>
+
+    <header>
+        <h1>Fellowship For Change 2027 (启创·英才计划) — Program Requirement</h1>
+        <p class="subtitle">Official 2027 program overview, deadline, essay prompts, and required application documents for Fellowship For Change.</p>
+    </header>
+
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th class="col-program">Program Overview</th>
+                    <th class="col-deadline">Deadline</th>
+                    <th class="col-essay">Official Essay Prompt(s)</th>
+                    <th class="col-docs">Other Application Documents Needed</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Fellowship For Change 2027 -->
+                <tr>
+                    <td>
+                        <span class="prog-badge">Qi Center &amp; Columbia Global Center</span>
+                        <span class="prog-name">Fellowship For Change 2027 (启创·英才计划)</span>
+                        <div style="font-size: 13px; color: var(--text-secondary);">1-Year Full Scholarship Social Innovation Fellowship (Grades 9–11; Summits in Beijing &amp; Yunnan)</div>
+                        <a href="https://qicenter.jinshuju.com/f/OXGOTk" target="_blank" class="action-link">Official Apply Form ↗</a>
+                        <a href="https://mp.weixin.qq.com/s/BcgJob9WO7m87tAPnQ_K3g" target="_blank" class="action-link">Official Announcement ↗</a>
+                    </td>
+                    <td>
+                        <div class="deadline-box">Final: Jan 10, 2027<br><span style="font-weight: 400; font-size: 12px;">23:59 BJT</span></div>
+                    </td>
+                    <td>
+                        <div class="essay-block">
+                            <span class="essay-label">Question 1</span>
+                            What is something you can spend a significant amount of time learning about, working on, or thinking about simply because you find it meaningful or fascinating? Tell us why.
+                            <br><span class="word-limit">Max 200 words (EN) / 400 words (CN)</span>
+                        </div>
+                        <div class="essay-block">
+                            <span class="essay-label">Question 2</span>
+                            Tell us about a time when you noticed that someone or a community was struggling and chose to support them. What did you do, and what motivated you?
+                            <br><span class="word-limit">Max 200 words (EN) / 400 words (CN)</span>
+                        </div>
+                        <div class="essay-block">
+                            <span class="essay-label">Question 3</span>
+                            What makes you unique as a Fellowship For Change applicant?
+                            <br><span class="word-limit">Max 200 words (EN) / 400 words (CN)</span>
+                        </div>
+                    </td>
+                    <td>
+                        <ul class="doc-list">
+                            <li><strong>Activity List (Up to 5 activities):</strong> Activities organized or played an important role in within the past 3 years (Year(s), total hours, inside/outside school, description <strong>≤ 30 words EN / 60 words CN</strong> each).</li>
+                            <li><strong>Identity Proof:</strong> Copy of Chinese ID or passport front page.</li>
+                            <li><strong>School Report Card:</strong> Latest Fall 2026 grades + full 2025–2026 academic year grades (upload in form or email to <em>ffc@qi-center.org</em>).</li>
+                            <li><strong>English Video (Required):</strong> Max <strong>2-minute video in English</strong> introducing yourself and sharing something not covered in the application.</li>
+                            <li><strong>Reference Letters (Optional, 1–2):</strong> Include reference's contact phone or email (upload or email to <em>ffc@qi-center.org</em>).</li>
+                        </ul>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
