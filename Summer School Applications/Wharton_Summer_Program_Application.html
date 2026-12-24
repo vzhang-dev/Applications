@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Wharton Summer Program Application</title>
+    <style>
+        :root {
+            --bg-color: #f5f5f7;
+            --card-bg: #ffffff;
+            --text-primary: #1d1d1f;
+            --text-secondary: #515154;
+            --text-muted: #86868b;
+            --accent-blue: #0071e3;
+            --accent-blue-light: #e8f2ff;
+            --wharton-navy: #011F5B;
+            --wharton-red: #990000;
+            --success-green: #248a3d;
+            --success-bg: #e9f7ec;
+            --warning-orange: #c93400;
+            --warning-bg: #fff3eb;
+            --border-color: #e5e5ea;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.07);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 36px 20px 80px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1020px;
+            margin: 0 auto;
+        }
+
+        .top-nav {
+            margin-bottom: 18px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .back-home-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 8px 16px;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s ease;
+        }
+
+        .back-home-btn:hover {
+            background: var(--accent-blue);
+            color: #ffffff;
+            border-color: var(--accent-blue);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #011F5B 0%, #1d3557 65%, #6b1d2f 100%);
+            color: #ffffff;
+            padding: 36px 40px;
+            border-radius: var(--radius-lg);
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-md);
+        }
+
+        header h1 {
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-bottom: 0;
+        }
+
+        /* Main View Tabs (Essay vs Programs) */
+        .main-tabs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 26px;
+        }
+
+        .main-tab-btn {
+            background: var(--card-bg);
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .main-tab-btn:hover {
+            border-color: #b0b0b8;
+            transform: translateY(-1px);
+        }
+
+        .main-tab-btn.active {
+            border-color: var(--accent-blue);
+            background: var(--accent-blue-light);
+            box-shadow: 0 4px 14px rgba(0, 113, 227, 0.14);
+        }
+
+        .tab-rank {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--accent-blue);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tab-badge {
+            background: var(--accent-blue);
+            color: #fff;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+        }
+
+        .tab-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .tab-sub {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .main-panel {
+            display: none;
+            animation: fadeIn 0.22s ease-in-out;
+        }
+
+        .main-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Program Switcher Pills inside Essays */
+        .program-switcher {
+            display: inline-flex;
+            background: #e5e5ea;
+            padding: 4px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+
+        .prog-btn {
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-size: 13.5px;
+            font-weight: 600;
+            padding: 7px 16px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .prog-btn.active {
+            background: #ffffff;
+            color: var(--text-primary);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Cards */
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 28px 32px;
+            margin-bottom: 22px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .section-title-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section-title-bar h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .prompt-box {
+            background: #f5f5f7;
+            border: 1px solid #e0e0e5;
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+            margin-bottom: 16px;
+        }
+
+        .prompt-label {
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .limit-badge {
+            background: #e5e5ea;
+            color: #1d1d1f;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .prompt-text {
+            font-size: 14.5px;
+            color: #3a3a3c;
+            font-style: italic;
+        }
+
+        .prompt-options {
+            margin-top: 8px;
+            padding-left: 18px;
+            font-size: 13.5px;
+            color: var(--text-secondary);
+            font-style: normal;
+        }
+
+        /* Essay Block */
+        .essay-item {
+            margin-bottom: 30px;
+        }
+
+        .essay-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .answer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .answer-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .version-pill {
+            background: var(--accent-blue-light);
+            color: var(--accent-blue);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .word-count-pill {
+            background: var(--success-bg);
+            color: var(--success-green);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .copy-btn {
+            background: var(--bg-color);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            font-size: 12.5px;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .copy-btn:hover {
+            background: var(--accent-blue);
+            color: #fff;
+            border-color: var(--accent-blue);
+        }
+
+        .answer-content {
+            background: #ffffff;
+            border: 1.5px solid #d2d2d7;
+            border-radius: var(--radius-md);
+            padding: 22px 26px;
+            font-size: 15px;
+            line-height: 1.75;
+            color: #1d1d1f;
+        }
+
+        .answer-content p {
+            margin-bottom: 14px;
+        }
+
+        .answer-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Program Cards in Tab 2 */
+        .program-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 26px 30px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .program-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 14px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .program-selection-tag {
+            display: inline-block;
+            background: var(--accent-blue-light);
+            color: var(--accent-blue);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 6px;
+        }
+
+        .program-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .location-badge {
+            background: var(--bg-color);
+            color: var(--text-secondary);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+        }
+
+        .program-meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            background: #f9f9fb;
+            padding: 14px 18px;
+            border-radius: var(--radius-md);
+            margin-bottom: 16px;
+            font-size: 13.5px;
+        }
+
+        .meta-item strong {
+            color: var(--text-secondary);
+            display: block;
+            font-size: 11.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .program-desc {
+            font-size: 15px;
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        .program-desc p {
+            margin-bottom: 12px;
+        }
+
+        .outcomes-box {
+            background: #f5f5f7;
+            border-radius: var(--radius-md);
+            padding: 18px 22px;
+            margin-top: 14px;
+        }
+
+        .outcomes-box h4 {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 10px;
+        }
+
+        .outcomes-box ul {
+            padding-left: 20px;
+            font-size: 14px;
+            color: var(--text-primary);
+        }
+
+        .outcomes-box li {
+            margin-bottom: 7px;
+        }
+
+        .outcomes-box li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .main-tabs {
+                grid-template-columns: 1fr;
+            }
+            header {
+                padding: 24px;
+            }
+            .card, .program-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Top Left Navigation -->
+    <nav class="top-nav" aria-label="Breadcrumb">
+        <a href="../index.html" class="back-home-btn">&larr; Back to Home</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Michael Wharton Summer Program Application</h1>
+    </header>
+
+    <!-- Top-Level Navigation Tabs: Essay (Main) vs Programs (Separate Tab) -->
+    <div class="main-tabs" role="tablist">
+        <button class="main-tab-btn active" id="main-btn-essay" onclick="switchMainTab('essay')" role="tab">
+            <div class="tab-rank">
+                <span>Main Section</span>
+                <span class="tab-badge">20261221</span>
+            </div>
+            <div class="tab-title">📝 Application Essays</div>
+            <div class="tab-sub">Essentials of Entrepreneurship &amp; Innovation and Startup Culture</div>
+        </button>
+
+        <button class="main-tab-btn" id="main-btn-programs" onclick="switchMainTab('programs')" role="tab">
+            <div class="tab-rank">
+                <span>Wharton Global Youth</span>
+                <span class="tab-badge">2 Programs</span>
+            </div>
+            <div class="tab-title">🎓 Selected Programs</div>
+            <div class="tab-sub">Program 1: Essentials of Entrepreneurship · Program 2: Innovation &amp; Startup Culture</div>
+        </button>
+    </div>
+
+    <!-- ==================== MAIN TAB 1: ESSAYS ==================== -->
+    <div class="main-panel active" id="main-panel-essay">
+        <!-- Program Filter inside Essay View -->
+        <div class="program-switcher" role="tablist" aria-label="Program Essay Filter">
+            <button class="prog-btn active" id="prog-btn-p1" onclick="switchEssayProgram('p1')">Program 1: Essentials of Entrepreneurship</button>
+            <button class="prog-btn" id="prog-btn-p2" onclick="switchEssayProgram('p2')">Program 2: Innovation and Startup Culture</button>
+            <button class="prog-btn" id="prog-btn-both" onclick="switchEssayProgram('both')">Show Both Programs</button>
+        </div>
+
+        <!-- Program 1 Essays -->
+        <div class="card" id="essay-card-p1">
+            <div class="section-title-bar">
+                <h2>Program 1: Essentials of Entrepreneurship</h2>
+                <span class="version-pill">Version 1 · 20261221</span>
+            </div>
+
+            <!-- Question 1 -->
+            <div class="essay-item">
+                <div class="prompt-box">
+                    <div class="prompt-label">
+                        <span>Essay Question 1 · Personal Background, Goals &amp; Program Fit</span>
+                        <span class="limit-badge">150–300 Words (or 60s Video)</span>
+                    </div>
+                    <div class="prompt-text">
+                        1. Tell us what we should know about you beyond your application. What has shaped your interests and goals, and why are you a strong fit for this program? Please respond in one of the following formats:
+                    </div>
+                    <ul class="prompt-options">
+                        <li>Written response (150–300 words)</li>
+                        <li>Video response (up to 60 seconds, publicly accessible link)</li>
+                    </ul>
+                </div>
+
+                <div class="answer-header">
+                    <div class="answer-title">
+                        <span>✅ Question 1 Essay Draft — Vibe Coding Journey &amp; Club Leadership</span>
+                        <span class="word-count-pill">315 Words</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('wharton-p1-q1', this)">📋 Copy Text</button>
+                </div>
+                <div class="answer-content" id="wharton-p1-q1">
+                    <p>When I moved to Silicon Valley for 9th grade, I went to several local AI exhibitions and got curious about what AI tools could do. In January 2026, I found a website called Replit, where I could type in my ideas and generate working web apps. First, I made a strategy game (<em>BattleGrid Commander</em>) and even signed up on a gaming site, hoping to publish it and make money. Next, I made an AP Chinese Exam Review app. My parents encouraged me to email my Chinese teacher; she praised it and asked me to share it with my classmates and keep updating it. I was really into vibe coding until my dad got an $80 bill for the tokens I used.</p>
+                    <p>Things changed during Chinese New Year when a family friend who runs an AI company visited us. When I told him about the $80 bill, he showed me how to use Visual Studio for free with my dad’s Claude account. Over the past year, across California and back in Beijing for 10th grade, I built nine apps, including a bilingual graphing calculator (<em>Formulatory</em>), a study planner (<em>StudentOS</em>), and a visual piano app (<em>SoundSight</em>). Back in Beijing, I also co-founded our school’s Vibe Coding Club. At first, my co-founder and I had different opinions on whether to hold classes online or in person, so we divided the work: he teaches basic coding online, and I run offline meetings on how to turn ideas into apps.</p>
+                    <p>These experiences make me a strong fit for <em>Essentials of Entrepreneurship</em>. Even though I built nine apps, very few people outside my school use them, so I want to learn how to research markets and turn ideas into real businesses. Because this program is team-based, I can also work well with different teammates and use vibe coding to help my Wharton group build a working demo for our final pitch.</p>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="essay-item">
+                <div class="prompt-box">
+                    <div class="prompt-label">
+                        <span>Essay Question 2 · Cause &amp; Entrepreneurial Solution</span>
+                        <span class="limit-badge">150–200 Words</span>
+                    </div>
+                    <div class="prompt-text">
+                        2. What cause are you passionate about, and how would you address it through entrepreneurship? (150-200 words)
+                    </div>
+                </div>
+
+                <div class="answer-header">
+                    <div class="answer-title">
+                        <span>✅ Question 2 Essay Draft — Two-Wheel Rider Safety &amp; StablAir X</span>
+                        <span class="word-count-pill">212 Words</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('wharton-p1-q2', this)">📋 Copy Text</button>
+                </div>
+                <div class="answer-content" id="wharton-p1-q2">
+                    <p>A cause I care deeply about is road safety for two-wheel riders. In both Beijing and California, I see students and delivery workers riding bicycles and e-bikes every day alongside fast traffic. On windy days or downhill roads, sudden crosswinds can easily knock a bike off balance, and most riders do not realize how much they are leaning until they crash.</p>
+                    <p>To address this, I teamed up with students from other classes for the Conrad Challenge to build <em>StablAir X</em>. It is a small sensor box on a bicycle that tracks wind speed, bike speed, and tilt angle, flashing warning lights when the bike leans past 8 degrees or when the wind gets too strong.</p>
+                    <p>Through entrepreneurship, I want to get <em>StablAir X</em> onto real bikes rather than leaving it as a science project. Working on our business plan taught me that casual city riders ride too slowly to need it, so we must focus on the right customers. My plan is to start by selling a lightweight, affordable version to parents of student commuters and beginner road cyclists, while partnering with school cycling clubs to test our device and gather rider feedback. At Wharton, I hope to learn how to refine this business model and bring our safety tool to market.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Program 2 Essays -->
+        <div class="card" id="essay-card-p2" style="display: none;">
+            <div class="section-title-bar">
+                <h2>Program 2: Innovation and Startup Culture</h2>
+                <span class="version-pill">Prompts &amp; Shared Question 1</span>
+            </div>
+
+            <!-- Question 1 -->
+            <div class="essay-item">
+                <div class="prompt-box">
+                    <div class="prompt-label">
+                        <span>Essay Question 1 · Personal Background, Goals &amp; Program Fit (Shared Prompt)</span>
+                        <span class="limit-badge">150–300 Words (or 60s Video)</span>
+                    </div>
+                    <div class="prompt-text">
+                        1. Tell us what we should know about you beyond your application. What has shaped your interests and goals, and why are you a strong fit for this program? Please respond in one of the following formats:
+                    </div>
+                    <ul class="prompt-options">
+                        <li>Written response (150–300 words)</li>
+                        <li>Video response (up to 60 seconds, publicly accessible link)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="essay-item">
+                <div class="prompt-box">
+                    <div class="prompt-label">
+                        <span>Essay Question 2 · Inefficient Product, Business Model, or System</span>
+                        <span class="limit-badge">150–200 Words</span>
+                    </div>
+                    <div class="prompt-text">
+                        2. Identify a product, business model, or system that feels inefficient or outdated. What would you change, and why? (150-200 words)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN TAB 2: SELECTED PROGRAMS ==================== -->
+    <div class="main-panel" id="main-panel-programs">
+        <!-- Program 1 -->
+        <div class="program-card">
+            <div class="program-header">
+                <div>
+                    <span class="program-selection-tag">Program 1 · Primary Selection</span>
+                    <div class="program-title">Essentials of Entrepreneurship</div>
+                </div>
+                <span class="location-badge">📍 In-Person · 2 Weeks</span>
+            </div>
+            <div class="program-meta-grid">
+                <div class="meta-item"><strong>Eligibility</strong>Classes of 2028, 2029, 2030</div>
+                <div class="meta-item"><strong>Sessions (2027)</strong>S1: Jun 6–19 · S2: Jun 20–Jul 3 · S3: Jul 11–24 · S4: Jul 25–Aug 7</div>
+                <div class="meta-item"><strong>Core Topics</strong>Venture creation, business development, entrepreneurship</div>
+                <div class="meta-item"><strong>Credential</strong>Wharton Global Youth Certificate of Completion</div>
+            </div>
+            <div class="program-desc">
+                <p><em>Essentials of Entrepreneurship</em> is an introductory residential program designed for students interested in exploring the foundations of launching a startup. Through interactive lectures, hands-on activities, and team collaboration, students build skills in innovation, marketing, and venture creation. The experience culminates in a final pitch competition, where teams present their startup ideas and receive real-time feedback.</p>
+                <p>All participants who complete the program will earn a Wharton Global Youth Certificate of Completion.</p>
+                <div class="outcomes-box">
+                    <h4>Upon Completion of the Program, Students Will Be Able To:</h4>
+                    <ul>
+                        <li>Complete a personalized Ikigai framework to identify a business idea that aligns with their passions, strengths, social impact goals, and viable market opportunities.</li>
+                        <li>Collaborate with team members to co-create a startup concept that leverages different skills and perspectives.</li>
+                        <li>Apply defined selection criteria—including severity, frequency, urgency, and market size—to evaluate and prioritize real-world problems worth solving.</li>
+                        <li>Conduct independent research using tools like Google Scholar, Pew Research, and the UN Sustainable Development Goals (SDGs) to uncover unmet market needs.</li>
+                        <li>Design and test a Minimum Viable Product (MVP) by conducting A/B tests and customer interviews to gather data and iterate on the solution.</li>
+                        <li>Create low-fidelity prototypes and mock-ups that demonstrate their product or service idea to potential users or stakeholders.</li>
+                        <li>Effectively develop and pitch a startup using storytelling techniques tailored for both elevator and full-format pitches.</li>
+                        <li>Craft a brand identity and marketing narrative by aligning their startup’s purpose, perception, positioning, and promotion into a corporate story.</li>
+                        <li>Collaborate with peers to build and manage a functional startup team using group decision-making tools.</li>
+                        <li>Develop a professional pitch deck that clearly communicates a problem, solution and business model and present it to a panel of judges for feedback.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Program 2 -->
+        <div class="program-card">
+            <div class="program-header">
+                <div>
+                    <span class="program-selection-tag">Program 2 · Alternative / Second Selection</span>
+                    <div class="program-title">Innovation and Startup Culture</div>
+                </div>
+                <span class="location-badge">📍 San Francisco · In-Person · 2 Weeks</span>
+            </div>
+            <div class="program-meta-grid">
+                <div class="meta-item"><strong>Eligibility</strong>Classes of 2028, 2029, 2030</div>
+                <div class="meta-item"><strong>Sessions (2027)</strong>Session 1: Jun 20–Jul 3 · Session 2: Jul 11–Jul 24</div>
+                <div class="meta-item"><strong>Core Topics</strong>Commercial &amp; social innovation, AI tools, venture implementation</div>
+                <div class="meta-item"><strong>Academic Lead</strong>Prof. Tyler Wry (Wharton Management)</div>
+            </div>
+            <div class="program-desc">
+                <p>Wharton’s <em>Innovation and Startup Culture</em> residential program introduces students to the dynamic world of entrepreneurial and venture-focused growth. Through hands-on projects and guided instruction, students explore innovation, venture creation, and the practical use of AI tools as they work together to develop and pitch original startup ideas. Along the way, they strengthen their communication, teamwork, and business model development skills.</p>
+                <p>All participants who successfully complete the program will earn a Wharton Global Youth Certificate of Completion.</p>
+                <div class="outcomes-box">
+                    <h4>By the End of the Program, Students Will Be Able To:</h4>
+                    <ul>
+                        <li>Apply idea generation strategies to identify and develop innovative solutions that create value for both people and the planet.</li>
+                        <li>Evaluate the profit potential of new venture ideas through market research, competitor analysis, and customer discovery.</li>
+                        <li>Design innovative business models and assess product-market fit using industry frameworks and entrepreneurial practices.</li>
+                        <li>Use AI tools to effectively support ideation, collaboration, communication, and venture development.</li>
+                        <li>Collaborate in teams to develop, refine, and deliver a persuasive startup pitch.</li>
+                        <li>Demonstrate strong communication and presentation skills, particularly in pitching venture concepts to an audience.</li>
+                        <li>Explore the practical applications of AI in innovation and entrepreneurship through hands-on activities and case studies.</li>
+                        <li>Experience business education at Wharton, applying academic concepts to real-world startup scenarios.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function switchMainTab(tab) {
+        const tabs = ['essay', 'programs'];
+        tabs.forEach(t => {
+            document.getElementById('main-btn-' + t).classList.toggle('active', t === tab);
+            document.getElementById('main-panel-' + t).classList.toggle('active', t === tab);
+        });
+    }
+
+    function switchEssayProgram(prog) {
+        document.getElementById('prog-btn-p1').classList.toggle('active', prog === 'p1');
+        document.getElementById('prog-btn-p2').classList.toggle('active', prog === 'p2');
+        document.getElementById('prog-btn-both').classList.toggle('active', prog === 'both');
+
+        const c1 = document.getElementById('essay-card-p1');
+        const c2 = document.getElementById('essay-card-p2');
+
+        if (prog === 'p1') {
+            c1.style.display = 'block';
+            c2.style.display = 'none';
+        } else if (prog === 'p2') {
+            c1.style.display = 'none';
+            c2.style.display = 'block';
+        } else {
+            c1.style.display = 'block';
+            c2.style.display = 'block';
+        }
+    }
+
+    function copyText(elementId, btn) {
+        const el = document.getElementById(elementId);
+        const text = el.innerText.trim();
+        navigator.clipboard.writeText(text).then(() => {
+            const original = btn.innerHTML;
+            btn.innerHTML = '✅ Copied!';
+            btn.style.background = '#248a3d';
+            btn.style.color = '#ffffff';
+            setTimeout(() => {
+                btn.innerHTML = original;
+                btn.style.background = '';
+                btn.style.color = '';
+            }, 1800);
+        });
+    }
+</script>
+
+</body>
+</html>

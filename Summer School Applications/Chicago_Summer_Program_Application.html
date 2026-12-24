@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael UChicago Summer Program Application</title>
+    <style>
+        :root {
+            --bg-color: #f5f5f7;
+            --card-bg: #ffffff;
+            --text-primary: #1d1d1f;
+            --text-secondary: #515154;
+            --text-muted: #86868b;
+            --accent-blue: #0071e3;
+            --accent-blue-light: #e8f2ff;
+            --accent-maroon: #800000;
+            --accent-maroon-light: #fdf2f2;
+            --success-green: #248a3d;
+            --success-bg: #e9f7ec;
+            --border-color: #e5e5ea;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.07);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 36px 20px 80px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1020px;
+            margin: 0 auto;
+        }
+
+        .top-nav {
+            margin-bottom: 18px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .back-home-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 8px 16px;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s ease;
+        }
+
+        .back-home-btn:hover {
+            background: var(--accent-blue);
+            color: #ffffff;
+            border-color: var(--accent-blue);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1d1d1f 0%, #4a151b 100%);
+            color: #ffffff;
+            padding: 36px 40px;
+            border-radius: var(--radius-lg);
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-md);
+        }
+
+        header h1 {
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-bottom: 0;
+        }
+
+        /* Main View Tabs (Essay vs Programs) */
+        .main-tabs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 26px;
+        }
+
+        .main-tab-btn {
+            background: var(--card-bg);
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .main-tab-btn:hover {
+            border-color: #b0b0b8;
+            transform: translateY(-1px);
+        }
+
+        .main-tab-btn.active {
+            border-color: var(--accent-blue);
+            background: var(--accent-blue-light);
+            box-shadow: 0 4px 14px rgba(0, 113, 227, 0.14);
+        }
+
+        .tab-rank {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--accent-blue);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tab-badge {
+            background: var(--accent-blue);
+            color: #fff;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+        }
+
+        .tab-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .tab-sub {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .main-panel {
+            display: none;
+            animation: fadeIn 0.22s ease-in-out;
+        }
+
+        .main-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Version Switcher Pills */
+        .version-switcher {
+            display: inline-flex;
+            background: #e5e5ea;
+            padding: 4px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+
+        .ver-btn {
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-size: 13.5px;
+            font-weight: 600;
+            padding: 7px 16px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .ver-btn.active {
+            background: #ffffff;
+            color: var(--text-primary);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Cards */
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 28px 32px;
+            margin-bottom: 22px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .prompt-box {
+            background: #f5f5f7;
+            border: 1px solid #e0e0e5;
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+            margin-bottom: 22px;
+        }
+
+        .prompt-label {
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .limit-badge {
+            background: #e5e5ea;
+            color: #1d1d1f;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .prompt-text {
+            font-size: 14.5px;
+            color: #3a3a3c;
+            font-style: italic;
+        }
+
+        /* Essay Version Block */
+        .version-block {
+            margin-bottom: 28px;
+        }
+
+        .version-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .answer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .answer-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .version-pill {
+            background: var(--accent-blue-light);
+            color: var(--accent-blue);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .word-count-pill {
+            background: var(--success-bg);
+            color: var(--success-green);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .copy-btn {
+            background: var(--bg-color);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            font-size: 12.5px;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .copy-btn:hover {
+            background: var(--accent-blue);
+            color: #fff;
+            border-color: var(--accent-blue);
+        }
+
+        .answer-content {
+            background: #ffffff;
+            border: 1.5px solid #d2d2d7;
+            border-radius: var(--radius-md);
+            padding: 22px 26px;
+            font-size: 15px;
+            line-height: 1.75;
+            color: #1d1d1f;
+        }
+
+        .answer-content p {
+            margin-bottom: 14px;
+        }
+
+        .answer-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Program Cards in Tab 2 */
+        .program-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 26px 30px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .program-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 14px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .program-selection-tag {
+            display: inline-block;
+            background: var(--accent-blue-light);
+            color: var(--accent-blue);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 6px;
+        }
+
+        .program-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .location-badge {
+            background: var(--bg-color);
+            color: var(--text-secondary);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+        }
+
+        .program-meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            background: #f9f9fb;
+            padding: 14px 18px;
+            border-radius: var(--radius-md);
+            margin-bottom: 16px;
+            font-size: 13.5px;
+        }
+
+        .meta-item strong {
+            color: var(--text-secondary);
+            display: block;
+            font-size: 11.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .program-desc {
+            font-size: 15px;
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        .program-desc p {
+            margin-bottom: 12px;
+        }
+
+        .program-desc p:last-child {
+            margin-bottom: 0;
+        }
+
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            margin-top: 12px;
+        }
+
+        .curriculum-box {
+            background: #f5f5f7;
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+        }
+
+        .curriculum-box h4 {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 10px;
+        }
+
+        .curriculum-box ul {
+            padding-left: 18px;
+            font-size: 14px;
+            color: var(--text-primary);
+        }
+
+        .curriculum-box li {
+            margin-bottom: 6px;
+        }
+
+        @media (max-width: 768px) {
+            .main-tabs {
+                grid-template-columns: 1fr;
+            }
+            header {
+                padding: 24px;
+            }
+            .card, .program-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Top Left Navigation -->
+    <nav class="top-nav" aria-label="Breadcrumb">
+        <a href="../index.html" class="back-home-btn">&larr; Back to Home</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Michael UChicago Summer Program Application</h1>
+    </header>
+
+    <!-- Top-Level Navigation Tabs: Essay (Main) vs Programs (Separate Tab) -->
+    <div class="main-tabs" role="tablist">
+        <button class="main-tab-btn active" id="main-btn-essay" onclick="switchMainTab('essay')" role="tab">
+            <div class="tab-rank">
+                <span>Main Section</span>
+                <span class="tab-badge">2 Versions</span>
+            </div>
+            <div class="tab-title">📝 Application Essay</div>
+            <div class="tab-sub">Version 1 (20261221) &amp; Version 2 (Fair Experiment v2)</div>
+        </button>
+
+        <button class="main-tab-btn" id="main-btn-programs" onclick="switchMainTab('programs')" role="tab">
+            <div class="tab-rank">
+                <span>Course Selection Details</span>
+                <span class="tab-badge">3 Programs</span>
+            </div>
+            <div class="tab-title">🎓 Selected Programs</div>
+            <div class="tab-sub">Experimental Economics · Pathways in Data Science · Data Science &amp; ML</div>
+        </button>
+    </div>
+
+    <!-- ==================== MAIN TAB 1: ESSAY ==================== -->
+    <div class="main-panel active" id="main-panel-essay">
+        <div class="card">
+            <!-- Prompt Box -->
+            <div class="prompt-box">
+                <div class="prompt-label">
+                    <span>Official UChicago Summer Program Essay Prompt</span>
+                    <span class="limit-badge">Limit: 500 Words</span>
+                </div>
+                <div class="prompt-text">
+                    Why do you want to spend time at the University of Chicago this summer? Why did you choose the particular program(s)/course(s) for which you have applied? Please be as specific as possible, and make sure your response covers each of the courses you chose on the Course Selection page. (Limit: 500 words)
+                </div>
+            </div>
+
+            <!-- Version Filter Bar -->
+            <div class="version-switcher" role="tablist" aria-label="Essay Version Filter">
+                <button class="ver-btn active" id="ver-btn-v1" onclick="switchVersion('v1')">Version 1 (20261221)</button>
+                <button class="ver-btn" id="ver-btn-v2" onclick="switchVersion('v2')">Version 2 (Fair Experiment v2)</button>
+                <button class="ver-btn" id="ver-btn-both" onclick="switchVersion('both')">Compare Both Versions</button>
+            </div>
+
+            <!-- Version 1 (20261221) -->
+            <div class="version-block" id="block-v1">
+                <div class="answer-header">
+                    <div class="answer-title">
+                        <span class="version-pill">Version 1 · 20261221</span>
+                        <span>Beijing vs. Silicon Valley Shopping &amp; Vibe Coding</span>
+                        <span class="word-count-pill">491 Words / 500 Max</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('essay-v1', this)">📋 Copy Text</button>
+                </div>
+                <div class="answer-content" id="essay-v1">
+                    <p>When I moved from Beijing to Mountain View, California, for 9th grade, my dad and I drove to Costco every weekend to buy groceries in bulk, paying with a physical credit card. This felt like the opposite of my life in China, where we ordered single items on phone apps and got free delivery within an hour. At first, I assumed this was just a cultural difference. But after taking Microeconomics in 10th grade, I started seeing the economic logic behind both habits.</p>
+                    <p>In shopping, the difference comes down to transaction and search costs. In China, high urban density keeps the marginal cost of delivery near zero, so people order single items anytime. Meanwhile, super-apps let shoppers compare dozens of sellers in seconds with free shipping, making them highly price-elastic. In California’s suburbs, driving takes time and gas. Buying in bulk at Costco spreads out the fixed cost of each trip—and once inside the store, few people will drive elsewhere just to save a dollar, making shoppers less sensitive to small price differences. Payment worked similarly: US consumers stick to credit cards for cashback rewards on an established network, while China jumped straight to mobile payments because a printed QR code costs vendors almost nothing.</p>
+                    <p>Still, comparing two countries has a flaw: too many variables—culture, geography, and infrastructure—change at once. To prove which incentives actually drive behavior, you need controlled tests. That is why <em>Economics from an Experimental Perspective</em> is my first choice. Because UChicago pioneered using lab and field experiments to test everyday decisions, I want to learn how to isolate variables, design experiments, and see where real people deviate from textbook models.</p>
+                    <p>This same question came up in my other hobby: &ldquo;vibe coding,&rdquo; using AI tools to build web apps. Over the past year, I built nine projects—from study tools like <em>Crack AP</em> and an AP vocabulary app, to a <em>Blackjack Simulator</em> modeling probability and card logic. While AI generates code in minutes, it cannot tell me how people actually use my apps—like which practice modes help students remember words longest, or why Blackjack players ignore math probabilities when taking risks. That revealed two gaps in my skills. First, I do not know how to collect and analyze user data, making <em>Pathways in Data Science</em> my second choice. I want to use Python to clean messy data, visualize trends, and turn raw numbers into real answers. Second, because I rely on AI to code, I do not want it to remain a &ldquo;black box.&rdquo; My third choice, <em>Data Science and Machine Learning</em>, goes further into training models and evaluating Large Language Models, helping me understand how the AI tools I use every day actually work.</p>
+                    <p>Experimental economics teaches me how to ask testable questions about human behavior; data science gives me the tools to measure the answers. Having lived in both Beijing and Silicon Valley, I am excited to bring observations from both worlds into UChicago’s labs and discussions.</p>
+                </div>
+            </div>
+
+            <!-- Version 2 (Fair Experiment v2) -->
+            <div class="version-block" id="block-v2" style="display: none;">
+                <div class="answer-header">
+                    <div class="answer-title">
+                        <span class="version-pill">Version 2 · Fair Experiment v2</span>
+                        <span>School Fair Mystery Draw &amp; Expected Value Experiment</span>
+                        <span class="word-count-pill">498 Words / 500 Max</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('essay-v2', this)">📋 Copy Text</button>
+                </div>
+                <div class="answer-content" id="essay-v2">
+                    <p>By lunchtime at our annual School Fair, my partners and I had a problem: a batch of small bouncing balls that nobody seemed to want. All morning, we had charged one price for every size. Customers almost always picked the large balls, and by noon, students would glance at what was left and walk to the next booth. We had sold fewer than 20.</p>
+                    <p>We argued over several fixes, and each one fell apart. Then I thought of Monopoly and the suspense before the dice land. What if we sold that suspense? We wrote ball sizes on slips of paper, put them in a box, and calculated a price per draw that would cover our costs. Soon, people were gathering and waiting for a turn. As the mix changed, so did our price: up when more large balls remained, down when fewer did. By the end of the afternoon, we had sold more than 40, over twice our morning total.</p>
+                    <p>I wanted to know why, so I registered for Microeconomics. It helped me see our morning mistake: we had put one price on goods that people valued differently. But it did not explain the line at our booth in the afternoon. Reading ahead about uncertainty and probability, I found the idea of expected value, which we had been estimating each time we adjusted the price. While expected values affected people’s choices, that still left a puzzle. Why would students who ignored a small ball in the morning pay for a draw that might win them the same one?</p>
+                    <p>The more I thought about it, the more questions came to mind. Our sales had doubled, but was it the draw, the new price, a bigger afternoon crowd, or simply that a line attracts a line? We had a good result, but we had not run an experiment.</p>
+                    <p>That is why <em>Economics from an Experimental Perspective</em> is my first choice. I want to learn how to separate those explanations and test them, perhaps by comparing a fixed price with a draw of equal expected value. The course also asks what motivates people to conserve resources, a question I see every day in my school canteen, where uneaten food piles up after lunch. My second choice, <em>Pathways in Data Science</em>, would let me approach such puzzles through evidence: collecting more and better data than our booth ever did, analyzing it in Python, and testing whether a pattern is real rather than relying on intuition.</p>
+                    <p>I am also looking for classmates who will challenge my explanations. Our best idea at the fair came only after we had rejected several weaker ones, and I would like to spend a summer among people who think critically and argue openly. When I return, I hope to run a test in our canteen: does a chance to win a big prize reduce food waste more than a small guaranteed reward of equal expected value? This time, I will start with a hypothesis and keep better records.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN TAB 2: SELECTED PROGRAMS ==================== -->
+    <div class="main-panel" id="main-panel-programs">
+        <!-- Selection 1 -->
+        <div class="program-card">
+            <div class="program-header">
+                <div>
+                    <span class="program-selection-tag">Selection 1 · First Choice</span>
+                    <div class="program-title">Economics from an Experimental Perspective</div>
+                </div>
+                <span class="location-badge">📍 Chicago Campus</span>
+            </div>
+            <div class="program-meta-grid">
+                <div class="meta-item"><strong>Category</strong>Economics &amp; Social Sciences</div>
+                <div class="meta-item"><strong>Session</strong>Session 2</div>
+                <div class="meta-item"><strong>Instructor</strong>Min Sok Lee</div>
+                <div class="meta-item"><strong>Tuition / Cost</strong>$9,720</div>
+            </div>
+            <div class="program-desc">
+                <p>A growing field in which the University of Chicago has been a leader, experimental economics uses experimental methods (i.e. observing everyday interactions and decisions made by people either in the lab or in the field) to explore economic questions ranging from how markets and other exchange systems work to what motivates people to make decisions about matters such as conserving environmental resources or donating to charitable causes.</p>
+                <p>Students will participate in laboratory experiments and discuss the results, thereby learning the underlying economic principles and the economic questions that the experiments were designed to address. Students will also engage in solving specific economic problems both individually and in a group.</p>
+            </div>
+        </div>
+
+        <!-- Selection 2 -->
+        <div class="program-card">
+            <div class="program-header">
+                <div>
+                    <span class="program-selection-tag">Selection 2 · Second Choice</span>
+                    <div class="program-title">Pathways in Data Science</div>
+                </div>
+                <span class="location-badge">📍 Chicago Campus</span>
+            </div>
+            <div class="program-meta-grid">
+                <div class="meta-item"><strong>Category</strong>Computer Science, Data Science &amp; Statistics</div>
+                <div class="meta-item"><strong>Prerequisites</strong>Pre-Calculus &amp; interest in coding/statistics</div>
+                <div class="meta-item"><strong>Tools</strong>Python &amp; Jupyter Notebooks</div>
+                <div class="meta-item"><strong>Tuition / Cost</strong>$9,720</div>
+            </div>
+            <div class="program-desc">
+                <p>In a world increasingly driven by information, data science has emerged as an all-encompassing term to describe the process of collecting, processing, analyzing, and drawing conclusions from data. The ability to use data science tools and understand their foundations is crucial for those who wish to engage with the greatest challenges in modern society.</p>
+                <p>This course introduces students to the full data science pipeline—question formulation, data collection, storage, computation, visualization, inference, prediction, and communication. In addition to lectures, labs, discussions, and visits by guest speakers, students will learn Python and Jupyter Notebooks and complete a capstone project using real-world data.</p>
+            </div>
+        </div>
+
+        <!-- Selection 3 -->
+        <div class="program-card">
+            <div class="program-header">
+                <div>
+                    <span class="program-selection-tag">Selection 3 · Third Choice</span>
+                    <div class="program-title">Data Science and Machine Learning</div>
+                </div>
+                <span class="location-badge">📍 Hong Kong Campus</span>
+            </div>
+            <div class="program-meta-grid">
+                <div class="meta-item"><strong>Category</strong>Data Science / Machine Learning / AI</div>
+                <div class="meta-item"><strong>Dates</strong>July 12 – July 30, 2027 (Approx. 3 Weeks)</div>
+                <div class="meta-item"><strong>Eligibility</strong>High school students (15+), strong math background</div>
+                <div class="meta-item"><strong>Tools</strong>Python, NumPy, pandas, Jupyter, LLMs</div>
+            </div>
+            <div class="program-desc">
+                <p>Potential content covered across the curriculum:</p>
+                <div class="curriculum-grid">
+                    <div class="curriculum-box">
+                        <h4>Foundations</h4>
+                        <ul>
+                            <li>Introduction to Data Science, Machine Learning, and Artificial Intelligence (AI)</li>
+                            <li>The Data Science Pipeline: From Questions to Insights</li>
+                            <li>Python Programming with Jupyter Notebooks</li>
+                            <li>Quantitative reasoning and critique of data-based claims</li>
+                            <li>Data Analysis with NumPy and pandas</li>
+                            <li>Data Visualization and Storytelling</li>
+                            <li>Building and training models</li>
+                        </ul>
+                    </div>
+                    <div class="curriculum-box">
+                        <h4>Modern AI</h4>
+                        <ul>
+                            <li>Exploring different AI and Large Language Models (LLMs)</li>
+                            <li>Applying pre-trained models for inferences</li>
+                            <li>Critical Evaluation of AI models and data</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function switchMainTab(tab) {
+        const tabs = ['essay', 'programs'];
+        tabs.forEach(t => {
+            document.getElementById('main-btn-' + t).classList.toggle('active', t === tab);
+            document.getElementById('main-panel-' + t).classList.toggle('active', t === tab);
+        });
+    }
+
+    function switchVersion(ver) {
+        document.getElementById('ver-btn-v1').classList.toggle('active', ver === 'v1');
+        document.getElementById('ver-btn-v2').classList.toggle('active', ver === 'v2');
+        document.getElementById('ver-btn-both').classList.toggle('active', ver === 'both');
+
+        const b1 = document.getElementById('block-v1');
+        const b2 = document.getElementById('block-v2');
+
+        if (ver === 'v1') {
+            b1.style.display = 'block';
+            b2.style.display = 'none';
+        } else if (ver === 'v2') {
+            b1.style.display = 'none';
+            b2.style.display = 'block';
+        } else {
+            b1.style.display = 'block';
+            b2.style.display = 'block';
+        }
+    }
+
+    function copyText(elementId, btn) {
+        const el = document.getElementById(elementId);
+        const text = el.innerText.trim();
+        navigator.clipboard.writeText(text).then(() => {
+            const original = btn.innerHTML;
+            btn.innerHTML = '✅ Copied!';
+            btn.style.background = '#248a3d';
+            btn.style.color = '#ffffff';
+            setTimeout(() => {
+                btn.innerHTML = original;
+                btn.style.background = '';
+                btn.style.color = '';
+            }, 1800);
+        });
+    }
+</script>
+
+</body>
+</html>
