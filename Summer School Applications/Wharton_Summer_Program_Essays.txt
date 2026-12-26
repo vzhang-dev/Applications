@@ -52,3 +52,13 @@ Riding my bike in Beijing and California, I noticed that normal bike safety gear
 To fix this, I teamed up with classmates for the Conrad Challenge to build StablAir X, a small sensor box on the bike that tracks wind speed and tilt angle, flashing warning lights and beeping when strong wind starts pushing the bike off balance.
 
 As business lead, I was responsible for identifying target customers, choosing sales channels, and developing our marketing plan. Beyond AP Microeconomics, I studied marketing on my own and surveyed riders, finding that one version and price would not work. Commuters only wanted a simple, cheap warning, while road cyclists wanted waterproof sensors and ride data. So I created two paths: selling a basic 150 RMB model directly online to commuters, and a 600 RMB Pro version with installation through bike shops and clubs, matching each product and channel to the right riders.
+
+================================================================================
+Version 2 (Final - Essay Question 2 · Essentials of Entrepreneurship) (198 Words)
+================================================================================
+
+A cause I care deeply about is using low-cost technology to protect everyday people whose safety needs are often overlooked. Riding my bike in Beijing and California, I saw this firsthand in road safety for students and commuters. Helmets only help after a crash, and tail lights only warn cars behind you, leaving nothing to warn riders before sudden crosswinds between tall buildings or on open roads push a bike off balance.
+
+To address this, I teamed up with classmates for the Conrad Challenge to build StablAir X, a small sensor box on the bike that tracks wind speed and tilt angle, flashing warning lights and beeping when strong wind starts pushing the bike off balance.
+
+Through entrepreneurship, I want to get StablAir X onto real bikes rather than leaving it as a school project. As business lead, I identified target customers, chose sales channels, and developed our marketing plan. Studying marketing beyond AP Microeconomics and surveying riders showed me that one version and price would not work. So I created two paths: selling a basic 150 RMB model directly online to commuters, and a 600 RMB Pro version through bike shops, making road safety both affordable and sustainable.
