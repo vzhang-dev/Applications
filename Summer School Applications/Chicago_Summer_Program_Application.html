@@ -473,10 +473,10 @@
         <button class="main-tab-btn active" id="main-btn-essay" onclick="switchMainTab('essay')" role="tab">
             <div class="tab-rank">
                 <span>Main Section</span>
-                <span class="tab-badge">2 Versions</span>
+                <span class="tab-badge">Version 3 · Final</span>
             </div>
             <div class="tab-title">📝 Application Essay</div>
-            <div class="tab-sub">Version 1 (20261221) &amp; Version 2 (Fair Experiment v2)</div>
+            <div class="tab-sub">Problem-Solving Builder, Economic Theory &amp; Experimental Testing (498 Words)</div>
         </button>
 
         <button class="main-tab-btn" id="main-btn-programs" onclick="switchMainTab('programs')" role="tab">
@@ -503,49 +503,21 @@
                 </div>
             </div>
 
-            <!-- Version Filter Bar -->
-            <div class="version-switcher" role="tablist" aria-label="Essay Version Filter">
-                <button class="ver-btn active" id="ver-btn-v1" onclick="switchVersion('v1')">Version 1 (20261221)</button>
-                <button class="ver-btn" id="ver-btn-v2" onclick="switchVersion('v2')">Version 2 (Fair Experiment v2)</button>
-                <button class="ver-btn" id="ver-btn-both" onclick="switchVersion('both')">Compare Both Versions</button>
-            </div>
-
-            <!-- Version 1 (20261221) -->
-            <div class="version-block" id="block-v1">
+            <!-- Version 3 (Final) -->
+            <div class="version-block" id="block-v3">
                 <div class="answer-header">
                     <div class="answer-title">
-                        <span class="version-pill">Version 1 · 20261221</span>
-                        <span>Beijing vs. Silicon Valley Shopping &amp; Vibe Coding</span>
-                        <span class="word-count-pill">491 Words / 500 Max</span>
-                    </div>
-                    <button class="copy-btn" onclick="copyText('essay-v1', this)">📋 Copy Text</button>
-                </div>
-                <div class="answer-content" id="essay-v1">
-                    <p>When I moved from Beijing to Mountain View, California, for 9th grade, my dad and I drove to Costco every weekend to buy groceries in bulk, paying with a physical credit card. This felt like the opposite of my life in China, where we ordered single items on phone apps and got free delivery within an hour. At first, I assumed this was just a cultural difference. But after taking Microeconomics in 10th grade, I started seeing the economic logic behind both habits.</p>
-                    <p>In shopping, the difference comes down to transaction and search costs. In China, high urban density keeps the marginal cost of delivery near zero, so people order single items anytime. Meanwhile, super-apps let shoppers compare dozens of sellers in seconds with free shipping, making them highly price-elastic. In California’s suburbs, driving takes time and gas. Buying in bulk at Costco spreads out the fixed cost of each trip—and once inside the store, few people will drive elsewhere just to save a dollar, making shoppers less sensitive to small price differences. Payment worked similarly: US consumers stick to credit cards for cashback rewards on an established network, while China jumped straight to mobile payments because a printed QR code costs vendors almost nothing.</p>
-                    <p>Still, comparing two countries has a flaw: too many variables—culture, geography, and infrastructure—change at once. To prove which incentives actually drive behavior, you need controlled tests. That is why <em>Economics from an Experimental Perspective</em> is my first choice. Because UChicago pioneered using lab and field experiments to test everyday decisions, I want to learn how to isolate variables, design experiments, and see where real people deviate from textbook models.</p>
-                    <p>This same question came up in my other hobby: &ldquo;vibe coding,&rdquo; using AI tools to build web apps. Over the past year, I built nine projects—from study tools like <em>Crack AP</em> and an AP vocabulary app, to a <em>Blackjack Simulator</em> modeling probability and card logic. While AI generates code in minutes, it cannot tell me how people actually use my apps—like which practice modes help students remember words longest, or why Blackjack players ignore math probabilities when taking risks. That revealed two gaps in my skills. First, I do not know how to collect and analyze user data, making <em>Pathways in Data Science</em> my second choice. I want to use Python to clean messy data, visualize trends, and turn raw numbers into real answers. Second, because I rely on AI to code, I do not want it to remain a &ldquo;black box.&rdquo; My third choice, <em>Data Science and Machine Learning</em>, goes further into training models and evaluating Large Language Models, helping me understand how the AI tools I use every day actually work.</p>
-                    <p>Experimental economics teaches me how to ask testable questions about human behavior; data science gives me the tools to measure the answers. Having lived in both Beijing and Silicon Valley, I am excited to bring observations from both worlds into UChicago’s labs and discussions.</p>
-                </div>
-            </div>
-
-            <!-- Version 2 (Fair Experiment v2) -->
-            <div class="version-block" id="block-v2" style="display: none;">
-                <div class="answer-header">
-                    <div class="answer-title">
-                        <span class="version-pill">Version 2 · Fair Experiment v2</span>
-                        <span>School Fair Mystery Draw &amp; Expected Value Experiment</span>
+                        <span class="version-pill">Version 3 · Final</span>
+                        <span>Problem-Solving Builder, Economic Theory &amp; Experimental Testing</span>
                         <span class="word-count-pill">498 Words / 500 Max</span>
                     </div>
-                    <button class="copy-btn" onclick="copyText('essay-v2', this)">📋 Copy Text</button>
+                    <button class="copy-btn" onclick="copyText('essay-v3', this)">📋 Copy Text</button>
                 </div>
-                <div class="answer-content" id="essay-v2">
-                    <p>By lunchtime at our annual School Fair, my partners and I had a problem: a batch of small bouncing balls that nobody seemed to want. All morning, we had charged one price for every size. Customers almost always picked the large balls, and by noon, students would glance at what was left and walk to the next booth. We had sold fewer than 20.</p>
-                    <p>We argued over several fixes, and each one fell apart. Then I thought of Monopoly and the suspense before the dice land. What if we sold that suspense? We wrote ball sizes on slips of paper, put them in a box, and calculated a price per draw that would cover our costs. Soon, people were gathering and waiting for a turn. As the mix changed, so did our price: up when more large balls remained, down when fewer did. By the end of the afternoon, we had sold more than 40, over twice our morning total.</p>
-                    <p>I wanted to know why, so I registered for Microeconomics. It helped me see our morning mistake: we had put one price on goods that people valued differently. But it did not explain the line at our booth in the afternoon. Reading ahead about uncertainty and probability, I found the idea of expected value, which we had been estimating each time we adjusted the price. While expected values affected people’s choices, that still left a puzzle. Why would students who ignored a small ball in the morning pay for a draw that might win them the same one?</p>
-                    <p>The more I thought about it, the more questions came to mind. Our sales had doubled, but was it the draw, the new price, a bigger afternoon crowd, or simply that a line attracts a line? We had a good result, but we had not run an experiment.</p>
-                    <p>That is why <em>Economics from an Experimental Perspective</em> is my first choice. I want to learn how to separate those explanations and test them, perhaps by comparing a fixed price with a draw of equal expected value. The course also asks what motivates people to conserve resources, a question I see every day in my school canteen, where uneaten food piles up after lunch. My second choice, <em>Pathways in Data Science</em>, would let me approach such puzzles through evidence: collecting more and better data than our booth ever did, analyzing it in Python, and testing whether a pattern is real rather than relying on intuition.</p>
-                    <p>I am also looking for classmates who will challenge my explanations. Our best idea at the fair came only after we had rejected several weaker ones, and I would like to spend a summer among people who think critically and argue openly. When I return, I hope to run a test in our canteen: does a chance to win a big prize reduce food waste more than a small guaranteed reward of equal expected value? This time, I will start with a hypothesis and keep better records.</p>
+                <div class="answer-content" id="essay-v3">
+                    <p>For me, learning starts when I notice a problem around me and try to build a way to fix it. Last year in Silicon Valley, after discovering AI-assisted &ldquo;vibe coding&rdquo; and learning Visual Studio, I started turning ideas into working tools. When classmates struggled with AP Chinese, I built an interactive review site my teacher used in class. After moving back to Beijing for 10th grade, I kept noticing things classmates needed and built nine more projects, including <em>Formulatory.site</em> to explain formulas from math and science to economics and CS in English and Chinese, <em>AP Vocab</em> for test prep, and <em>SoundSight</em>, which turns piano notes into light patterns so people with hearing loss can &ldquo;see&rdquo; music.</p>
+                    <p>However, while building these projects, I realized tools alone are not enough. Solving problems well requires understanding why people act as they do and how economic rules work. That led me to take AP Microeconomics and read Mankiw’s <em>Principles of Economics</em> and Thaler’s <em>Nudge</em>. What I learned immediately changed my work. When I shared my free <em>AP Vocab</em> site with classmates and heard many stopped after a few days, I used ideas from <em>Nudge</em>, adding daily targets and progress streaks so keeping up felt easier than quitting. Similarly, as business lead on my Conrad Challenge team for <em>StablAir X</em>, a bicycle crosswind warning box, price elasticity explained a surprise in our rider surveys: budget-conscious commuters hesitated at 150 RMB because they felt crosswind crashes were rare, while road cyclists willingly paid 600 RMB for better sensors. Seeing that difference helped me set two prices and plan a 40-rider test in Beijing.</p>
+                    <p>Still, this left a harder question: when friends said they used <em>AP Vocab</em> longer, was it really my streaks, or just upcoming exams? I had useful tools, but had not run a controlled experiment. That is why I want to study at UChicago, not only because Richard Thaler wrote <em>Nudge</em> there, but because I want to be in a serious academic environment where people genuinely love learning, question easy answers, and debate why ideas work. My first choice, <em>Economics from an Experimental Perspective</em>, fits how I learn best: taking part in lab experiments and debating results with classmates will teach me to separate variables and design fair tests. My second and third choices, <em>Pathways in Data Science</em> and <em>Data Science and Machine Learning</em>, will teach me to analyze the results. Both use Python and Jupyter Notebooks to clean data from my apps and rider surveys and spot real trends instead of relying on word of mouth, while <em>Data Science and Machine Learning</em> also lets me look inside the &ldquo;black box&rdquo; of the Large Language Models I code with.</p>
+                    <p>Having built projects with classmates in Silicon Valley and Beijing, I have seen how differently students in the US and China study, use technology, and make choices. As co-founder of my school’s Vibe Coding Club, I cannot wait to bring those experiences and questions from my projects into UChicago’s labs and group discussions.</p>
                 </div>
             </div>
         </div>
