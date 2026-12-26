@@ -42,3 +42,13 @@ Nothing excites me more than spotting an everyday problem and building a real to
 Wanting more students to build their own ideas, I co-founded my school’s Vibe Coding Club. Many classmates hesitated at first, thinking coding was too hard. To convince them, I showed live demos of my sites and how quickly an idea on paper could become a working tool. Once they joined, my co-founder and I planned our curriculum and weekly activities together: he leads online sessions on coding basics, while I run in-person workshops where members pick a daily problem, sketch how their site should look, and test each other’s projects.
 
 Having gone to high school in Silicon Valley and Beijing, I have seen how differently students in the US and China study, use apps, and solve problems. Now, I want to promote my projects to more users outside my school and make them truly successful. Innovation and Startup Culture will teach me how to find out what users want, study competitors, and turn a project into a real business, while I use vibe coding to help my Wharton team build a working demo for our final pitch.
+
+================================================================================
+Version 2 (Final - Essay Question 2 · Innovation and Startup Culture) (194 Words)
+================================================================================
+
+Riding my bike in Beijing and California, I noticed that normal bike safety gear is outdated. Helmets only protect your head after a crash, and tail lights only warn cars behind you. Searching online, I found nothing that warns riders before sudden crosswinds between tall buildings or on open roads push a bike off balance.
+
+To fix this, I teamed up with classmates for the Conrad Challenge to build StablAir X, a small sensor box on the bike that tracks wind speed and tilt angle, flashing warning lights and beeping when strong wind starts pushing the bike off balance.
+
+As business lead, I was responsible for identifying target customers, choosing sales channels, and developing our marketing plan. Beyond AP Microeconomics, I studied marketing on my own and surveyed riders, finding that one version and price would not work. Commuters only wanted a simple, cheap warning, while road cyclists wanted waterproof sensors and ride data. So I created two paths: selling a basic 150 RMB model directly online to commuters, and a 600 RMB Pro version with installation through bike shops and clubs, matching each product and channel to the right riders.
