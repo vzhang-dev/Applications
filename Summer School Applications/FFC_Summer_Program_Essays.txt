@@ -1,0 +1,110 @@
+Fellowship For Change (FFC 2027 · 启创·英才计划) Application Essays
+Limit: Max 200 Words (EN) / 400 Words (CN) per Question
+
+================================================================================
+Version 1 (Original FFC.docx Version)
+================================================================================
+
+[Essay Question 1 (Max 200 Words)]
+What is something you can spend a significant amount of time learning about, working on, or thinking about simply because you find it meaningful or fascinating? Tell us why.
+
+--- Version 1 Draft (193 Words) ---
+Something I can spend hours working on and thinking about is AI-assisted coding, or "vibe coding." When I first taught myself to code with AI during ninth grade at my high school in Silicon Valley, I just wanted to remake strategy games I liked. Many people assume vibe coding simply means telling AI what to do. However, after a local engineer friend showed me how to manage larger projects in Visual Studio, I realized that while AI can generate code, it has no imagination. Creativity and design still have to come from me—I spend hours thinking about what to build, sketching layouts, and breaking ideas into clear logic.
+
+What makes these hours truly meaningful to me is shifting from a passive technology user to an active creator. Instead of just wondering "what if," I can test my own ideas in the real world. Having played piano for years, I wondered how music might look visually and built SoundSight, turning notes into moving light patterns for hearing-impaired learners. I also created Formulatory to turn abstract bilingual math formulas into interactive graphs. Turning an invisible thought in my head into something tangible—and potentially useful to others—never gets old.
+
+
+[Essay Question 2 (Max 200 Words)]
+Tell us about a time when you noticed that someone or a community was struggling and chose to support them. What did you do, and what motivated you?
+
+--- Version 1 Draft (191 Words) ---
+In ninth grade at Los Altos High School, I took AP Chinese. Because I grew up speaking Chinese, the language came naturally to me. However, looking around the classroom, I noticed many of my non-native classmates were feeling overwhelmed by dense vocabulary lists and long reading passages before unit exams. Meanwhile, our teacher was stretched thin preparing extra review handouts for students at very different levels.
+
+Seeing my friends frustrated by something I was comfortable with motivated me to support them using what I was good at. I talked with classmates after class to understand where they got stuck—such as telling similar characters apart and grasping cultural context. Then, combining my language background with coding, I organized our current unit’s vocabulary and reading themes into an interactive website—AP Chinese Exam Review—and emailed my teacher to see if it could help.
+
+She happily adopted it for classroom review, and as the semester went on, she asked me to keep updating it with each new unit based on students' feedback. Even after returning to China for tenth grade, I have continued building new study tools to support peers around me.
+
+
+[Essay Question 3 (Max 200 Words)]
+What makes you unique as a Fellowship For Change applicant?
+
+--- Version 1 Draft (195 Words) ---
+What makes me unique as an FFC applicant is how I combine cross-cultural adaptability, economics-informed product thinking, and the ability to rally peers to turn ideas into action.
+
+Moving from middle school in Beijing to ninth grade at Los Altos High School in Silicon Valley, and now back to Beijing 101 High School, taught me to adapt quickly to unfamiliar environments. Experiencing both educational systems also gave me complementary strengths: U.S. project-based discussions trained me to question assumptions and explore open-ended problems, while Chinese schooling built my rigorous analytical foundation and disciplined execution.
+
+Furthermore, I look at problems through both technology and microeconomics. When building apps or leading our cross-class Conrad Challenge team on a cycling crosswind warning device, I do not just ask how a tool works technically—I think about human incentives and behavioral "nudges" that make people actually adopt a solution.
+
+Finally, I love empowering others. Having co-founded our school’s Vibe Coding Club to teach classmates how to turn ideas into working software, I can help fellow FFC members rapidly prototype their social innovation concepts—bringing both creative spark and practical execution to our cohort.
+
+
+================================================================================
+Version 2 (Previous HTML Version)
+================================================================================
+
+[Essay Question 1 (194 Words)]
+Something I can spend hours working on and thinking about is AI-assisted coding, or "vibe coding." In ninth grade in Silicon Valley, after going to local AI exhibitions, I started using Replit to make a strategy game and a Chinese review website. I was hooked until my dad got an $80 bill for my AI usage! During Chinese New Year, a family friend who runs an AI company showed me how to move from paid Replit prompts to Visual Studio, where I could see the whole project structure and edit code files directly.
+
+Many people think vibe coding just means telling AI what to do. But after building nine web projects, I learned that while AI can write code in seconds, it cannot decide what problem is worth solving or how to make a tool simple for classmates to use. I still spend hours sketching layouts, testing buttons myself, and fixing features that break. Having played piano for years, I wondered how people with hearing loss could experience music, so I built SoundSight to turn piano notes into moving colors and shapes on screen. I also built Formulatory so classmates can look up math formulas in both English and Chinese and test them on graphs.
+
+
+[Essay Question 2 (193 Words)]
+In ninth grade at Los Altos High School, I took AP Chinese for my language credit. Because I grew up in Beijing, the class was easy for me. Before unit tests, however, I saw many of my non-native classmates stressing over long vocabulary lists and reading passages. Unlike me, they had no one at home to speak Chinese with, and our teacher alone could not make separate review sheets for every student who fell behind.
+
+Seeing my friends frustrated by something I knew well made me want to help. I asked several classmates after class where they got stuck, and they told me they kept mixing up similar-looking characters and forgetting sentence patterns. Using what I was learning in AI coding, I built a Unit 6 review website that grouped similar-looking characters side by side with flashcards and practice quizzes, and emailed the link to my teacher.
+
+She was really happy with it, used it for class review, and asked me to keep updating it for new units based on classmates' feedback. Seeing classmates actually use something I made inspired me to keep building free study tools after returning to Beijing for tenth grade.
+
+
+[Essay Question 3 (195 Words)]
+Moving from middle school in Beijing to ninth grade at Los Altos High School in Silicon Valley, and now back to Beijing 101 High School, trained me in two very different ways of learning.
+
+In California, classes encouraged us to ask open-ended questions, and living in Silicon Valley surrounded by new AI tools got me excited to try building apps myself. Whenever I had an idea, I was not afraid to jump in and make a rough website right away. Returning to Beijing 101 gave me what a quick prototype alone cannot: deep, structured training in math and science, and the discipline to work through hard problems step by step.
+
+More importantly, experiencing both worlds taught me that building a working tool is only half the job. Even after I built nine websites and worked with my Conrad Challenge team on a bicycle crosswind warning box, I realized people only adopt a solution when it fits their real habits and incentives—something I now explore in AP Microeconomics and by reading Nudge. Whether co-founding our school’s Vibe Coding Club or working with FFC peers in Beijing and Yunnan, I want to build solutions people actually use.
+
+
+================================================================================
+Version 3 (Final - Grade 10 Authentic & Aligned with UChicago/Wharton)
+================================================================================
+
+[Essay Question 1 (195 Words / 200 Max)]
+What is something you can spend a significant amount of time learning about, working on, or thinking about simply because you find it meaningful or fascinating? Tell us why.
+
+Something I can spend hours working on and thinking about is building tools to solve problems around me and figuring out what makes people actually use them. Since learning Visual Studio and AI-assisted "vibe coding" in ninth grade, I have built nine websites, including Formulatory.site to explain formulas from math and science to economics and CS in English and Chinese, and SoundSight, which turns piano notes into light patterns so people with hearing loss can "see" music.
+
+However, as I built more projects, I realized making a product is not enough. I got even more curious about why people choose to use or buy something. Taking AP Microeconomics and reading Mankiw’s Principles of Economics and Thaler’s Nudge on my own changed my work. When classmates stopped using my free AP Vocab site after a few days, I used ideas from Nudge, adding daily targets and progress streaks so keeping up felt easier than quitting. Similarly, as business lead on my Conrad team for StablAir X, a bike crosswind warning box, price elasticity explained why commuters felt crashes were rare and hesitated at 150 RMB, while road cyclists paid 600 RMB, helping me set two prices.
+
+
+[Essay Question 2 (178 Words / 200 Max)]
+Tell us about a time when you noticed that someone or a community was struggling and chose to support them. What did you do, and what motivated you?
+
+In ninth grade at Los Altos High School in California, I took AP Chinese for my school language requirement. Before unit tests, I noticed many of my non-native classmates feeling stressed and falling behind. Because I grew up in Beijing, the material was familiar to me, and seeing my friends get frustrated made me want to find a practical way to help.
+
+After class, I asked several classmates where they got stuck. They told me they kept mixing up similar-looking characters and forgetting sentence patterns in reading passages. So I built a unit review website with flashcards, practice quizzes, and similar characters placed next to each other, then emailed the link to my teacher.
+
+She was really happy with it and used it with our whole class. Once we started using it, I kept improving it by asking classmates for feedback, fixing confusing quiz questions, adding clearer hints, and updating the site for new units as my teacher requested. Seeing how something I made and refined could make studying easier for my friends inspired me to keep building free websites for classmates after returning to Beijing.
+
+
+[Essay Question 3 (199 Words / 200 Max)]
+What makes you unique as a Fellowship For Change applicant?
+
+Having gone to high school in both Silicon Valley and Beijing, I have seen how differently students in the US and China study, use apps, and solve problems. In California, open-ended classes and trying out new AI tools inspired me to jump in and test ideas right away, while Beijing 101 gave me the discipline to solve hard problems step by step.
+
+What also sets me apart is that I do not just build alone. Wanting more students to build their own ideas, I co-founded my school’s Vibe Coding Club. Many classmates hesitated at first, thinking coding was too hard. To convince them, I showed live demos of my sites and how quickly an idea on paper could become a working tool. Once they joined, my co-founder and I planned our curriculum and weekly activities together: he leads online sessions on coding basics, while I run after-school meetings where members pick a daily problem, sketch how their site should look, and test each other’s projects.
+
+At FFC, I want to learn how to bring my projects beyond my school so more people can benefit from them, while using vibe coding to help my FFC team build a working demo.
+
+
+[Required 2-Minute English Video Script (Final - 198 Words · ~1 Min 30 Sec)]
+Please upload a video no longer than 2 minutes introducing yourself in English and telling us something about yourself that we wouldn’t know from your application above.
+
+Hi! I’m Michael Yang, a tenth grader at Beijing 101 High School. Since my essays talk about my coding projects, I want to share two things I love outside the classroom: wrestling and chess.
+
+When I moved to California for ninth grade, I wanted to try a new sport, so I joined our school wrestling team with zero experience. Honestly, I lost a lot at first! But I went to two-hour practices every day. On match days when I wasn’t playing, I brought energy bars for my teammates and cheered for them. Wrestling taught me how to take a fall, get back up, and support my team.
+
+My other favorite thing is chess. Right after arriving in California, I didn’t know anyone and had no official rating. One weekend, I searched online by myself and signed up for a local chess tournament. Playing all day was tough, but I won a trophy!
+
+As I told my dad that day: if I win, I get a win; if I lose, I learn a lesson. By studying my mistakes after every game, I raised my rating from 1200 to 1700.
+
+Wrestling and chess taught me not to be afraid of failing when trying something new, and I’m excited to bring that team spirit to FFC. Thank you!

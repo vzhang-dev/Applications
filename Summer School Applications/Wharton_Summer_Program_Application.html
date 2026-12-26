@@ -494,10 +494,10 @@
         <button class="main-tab-btn active" id="main-btn-essay" onclick="switchMainTab('essay')" role="tab">
             <div class="tab-rank">
                 <span>Main Section</span>
-                <span class="tab-badge">20261221</span>
+                <span class="tab-badge">Version 2</span>
             </div>
             <div class="tab-title">📝 Application Essays</div>
-            <div class="tab-sub">Essentials of Entrepreneurship &amp; Innovation and Startup Culture</div>
+            <div class="tab-sub">Program 1: Innovation &amp; Startup Culture · Program 2: Essentials of Entrepreneurship</div>
         </button>
 
         <button class="main-tab-btn" id="main-btn-programs" onclick="switchMainTab('programs')" role="tab">
@@ -506,7 +506,7 @@
                 <span class="tab-badge">2 Programs</span>
             </div>
             <div class="tab-title">🎓 Selected Programs</div>
-            <div class="tab-sub">Program 1: Essentials of Entrepreneurship · Program 2: Innovation &amp; Startup Culture</div>
+            <div class="tab-sub">Program 1: Innovation &amp; Startup Culture · Program 2: Essentials of Entrepreneurship</div>
         </button>
     </div>
 
@@ -514,23 +514,23 @@
     <div class="main-panel active" id="main-panel-essay">
         <!-- Program Filter inside Essay View -->
         <div class="program-switcher" role="tablist" aria-label="Program Essay Filter">
-            <button class="prog-btn active" id="prog-btn-p1" onclick="switchEssayProgram('p1')">Program 1: Essentials of Entrepreneurship</button>
-            <button class="prog-btn" id="prog-btn-p2" onclick="switchEssayProgram('p2')">Program 2: Innovation and Startup Culture</button>
+            <button class="prog-btn active" id="prog-btn-p1" onclick="switchEssayProgram('p1')">Program 1: Innovation and Startup Culture</button>
+            <button class="prog-btn" id="prog-btn-p2" onclick="switchEssayProgram('p2')">Program 2: Essentials of Entrepreneurship</button>
             <button class="prog-btn" id="prog-btn-both" onclick="switchEssayProgram('both')">Show Both Programs</button>
         </div>
 
-        <!-- Program 1 Essays -->
+        <!-- Program 1 Essays: Innovation and Startup Culture -->
         <div class="card" id="essay-card-p1">
             <div class="section-title-bar">
-                <h2>Program 1: Essentials of Entrepreneurship</h2>
-                <span class="version-pill">Version 1 · 20261221</span>
+                <h2>Program 1: Innovation and Startup Culture</h2>
+                <span class="version-pill">Version 2 · Final</span>
             </div>
 
             <!-- Question 1 -->
             <div class="essay-item">
                 <div class="prompt-box">
                     <div class="prompt-label">
-                        <span>Essay Question 1 · Personal Background, Goals &amp; Program Fit</span>
+                        <span>Essay Question 1 · Personal Background, Goals &amp; Program Fit (Shared Prompt)</span>
                         <span class="limit-badge">150–300 Words (or 60s Video)</span>
                     </div>
                     <div class="prompt-text">
@@ -544,15 +544,66 @@
 
                 <div class="answer-header">
                     <div class="answer-title">
-                        <span>✅ Question 1 Essay Draft — Vibe Coding Journey &amp; Club Leadership</span>
-                        <span class="word-count-pill">315 Words</span>
+                        <span>✅ Question 1 Essay — Creativity, Club Leadership &amp; US-China Experience</span>
+                        <span class="word-count-pill">297 Words / 300 Max</span>
                     </div>
                     <button class="copy-btn" onclick="copyText('wharton-p1-q1', this)">📋 Copy Text</button>
                 </div>
                 <div class="answer-content" id="wharton-p1-q1">
-                    <p>When I moved to Silicon Valley for 9th grade, I went to several local AI exhibitions and got curious about what AI tools could do. In January 2026, I found a website called Replit, where I could type in my ideas and generate working web apps. First, I made a strategy game (<em>BattleGrid Commander</em>) and even signed up on a gaming site, hoping to publish it and make money. Next, I made an AP Chinese Exam Review app. My parents encouraged me to email my Chinese teacher; she praised it and asked me to share it with my classmates and keep updating it. I was really into vibe coding until my dad got an $80 bill for the tokens I used.</p>
-                    <p>Things changed during Chinese New Year when a family friend who runs an AI company visited us. When I told him about the $80 bill, he showed me how to use Visual Studio for free with my dad’s Claude account. Over the past year, across California and back in Beijing for 10th grade, I built nine apps, including a bilingual graphing calculator (<em>Formulatory</em>), a study planner (<em>StudentOS</em>), and a visual piano app (<em>SoundSight</em>). Back in Beijing, I also co-founded our school’s Vibe Coding Club. At first, my co-founder and I had different opinions on whether to hold classes online or in person, so we divided the work: he teaches basic coding online, and I run offline meetings on how to turn ideas into apps.</p>
-                    <p>These experiences make me a strong fit for <em>Essentials of Entrepreneurship</em>. Even though I built nine apps, very few people outside my school use them, so I want to learn how to research markets and turn ideas into real businesses. Because this program is team-based, I can also work well with different teammates and use vibe coding to help my Wharton group build a working demo for our final pitch.</p>
+                    <p>Nothing excites me more than noticing a problem around me and turning an idea in my head into a real tool that fixes it. Last year in Silicon Valley, after discovering AI-assisted &ldquo;vibe coding&rdquo; and learning Visual Studio, I started turning ideas into working websites. When classmates struggled with AP Chinese, I built an interactive review site my teacher used in class. After moving back to Beijing for 10th grade, I kept noticing things classmates needed and built nine more projects, including <em>Formulatory.site</em> to explain formulas from math and science to economics and CS in English and Chinese, <em>AP Vocab</em> for test prep, and <em>SoundSight</em>, which turns piano notes into light patterns so people with hearing loss can &ldquo;see&rdquo; music.</p>
+                    <p>Wanting more students to build their own ideas, I co-founded my school’s Vibe Coding Club. Many classmates hesitated at first, thinking coding was too hard. To convince them, I showed live demos of my sites and how quickly an idea on paper could become a working tool. Once they joined, my co-founder and I planned our curriculum and weekly activities together: he leads online sessions on coding basics, while I run in-person workshops where members pick a daily problem, sketch how their site should look, and test each other’s projects.</p>
+                    <p>Having gone to high school in Silicon Valley and Beijing, I have seen how differently students in the US and China study, use apps, and solve problems. Now, I want to promote my projects to more users outside my school and make them truly successful. <em>Innovation and Startup Culture</em> will teach me how to find out what users want, study competitors, and turn a project into a real business, while I use vibe coding to help my Wharton team build a working demo for our final pitch.</p>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="essay-item">
+                <div class="prompt-box">
+                    <div class="prompt-label">
+                        <span>Essay Question 2 · Inefficient Product, Business Model, or System</span>
+                        <span class="limit-badge">150–200 Words</span>
+                    </div>
+                    <div class="prompt-text">
+                        2. Identify a product, business model, or system that feels inefficient or outdated. What would you change, and why? (150-200 words)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Program 2 Essays: Essentials of Entrepreneurship -->
+        <div class="card" id="essay-card-p2" style="display: none;">
+            <div class="section-title-bar">
+                <h2>Program 2: Essentials of Entrepreneurship</h2>
+                <span class="version-pill">Version 1 &amp; Shared Q1</span>
+            </div>
+
+            <!-- Question 1 -->
+            <div class="essay-item">
+                <div class="prompt-box">
+                    <div class="prompt-label">
+                        <span>Essay Question 1 · Personal Background, Goals &amp; Program Fit (Shared Prompt)</span>
+                        <span class="limit-badge">150–300 Words (or 60s Video)</span>
+                    </div>
+                    <div class="prompt-text">
+                        1. Tell us what we should know about you beyond your application. What has shaped your interests and goals, and why are you a strong fit for this program? Please respond in one of the following formats:
+                    </div>
+                    <ul class="prompt-options">
+                        <li>Written response (150–300 words)</li>
+                        <li>Video response (up to 60 seconds, publicly accessible link)</li>
+                    </ul>
+                </div>
+
+                <div class="answer-header">
+                    <div class="answer-title">
+                        <span>✅ Question 1 Essay — Creativity, Club Leadership &amp; US-China Experience</span>
+                        <span class="word-count-pill">296 Words / 300 Max</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyText('wharton-p2-q1', this)">📋 Copy Text</button>
+                </div>
+                <div class="answer-content" id="wharton-p2-q1">
+                    <p>Nothing excites me more than noticing a problem around me and turning an idea in my head into a real tool that fixes it. Last year in Silicon Valley, after discovering AI-assisted &ldquo;vibe coding&rdquo; and learning Visual Studio, I started turning ideas into working websites. When classmates struggled with AP Chinese, I built an interactive review site my teacher used in class. After moving back to Beijing for 10th grade, I kept noticing things classmates needed and built nine more projects, including <em>Formulatory.site</em> to explain formulas from math and science to economics and CS in English and Chinese, <em>AP Vocab</em> for test prep, and <em>SoundSight</em>, which turns piano notes into light patterns so people with hearing loss can &ldquo;see&rdquo; music.</p>
+                    <p>Wanting more students to build their own ideas, I co-founded my school’s Vibe Coding Club. Many classmates hesitated at first, thinking coding was too hard. To convince them, I showed live demos of my sites and how quickly an idea on paper could become a working tool. Once they joined, my co-founder and I planned our curriculum and weekly activities together: he leads online sessions on coding basics, while I run in-person workshops where members pick a daily problem, sketch how their site should look, and test each other’s projects.</p>
+                    <p>Having gone to high school in Silicon Valley and Beijing, I have seen how differently students in the US and China study, use apps, and solve problems. Now, I want to promote my projects to more users outside my school and make them truly successful. <em>Essentials of Entrepreneurship</em> will teach me how to find out what users want, study competitors, and turn a project into a real business, while I use vibe coding to help my Wharton team build a working demo for our final pitch.</p>
                 </div>
             </div>
 
@@ -573,50 +624,12 @@
                         <span>✅ Question 2 Essay Draft — Two-Wheel Rider Safety &amp; StablAir X</span>
                         <span class="word-count-pill">212 Words</span>
                     </div>
-                    <button class="copy-btn" onclick="copyText('wharton-p1-q2', this)">📋 Copy Text</button>
+                    <button class="copy-btn" onclick="copyText('wharton-p2-q2', this)">📋 Copy Text</button>
                 </div>
-                <div class="answer-content" id="wharton-p1-q2">
+                <div class="answer-content" id="wharton-p2-q2">
                     <p>A cause I care deeply about is road safety for two-wheel riders. In both Beijing and California, I see students and delivery workers riding bicycles and e-bikes every day alongside fast traffic. On windy days or downhill roads, sudden crosswinds can easily knock a bike off balance, and most riders do not realize how much they are leaning until they crash.</p>
                     <p>To address this, I teamed up with students from other classes for the Conrad Challenge to build <em>StablAir X</em>. It is a small sensor box on a bicycle that tracks wind speed, bike speed, and tilt angle, flashing warning lights when the bike leans past 8 degrees or when the wind gets too strong.</p>
                     <p>Through entrepreneurship, I want to get <em>StablAir X</em> onto real bikes rather than leaving it as a science project. Working on our business plan taught me that casual city riders ride too slowly to need it, so we must focus on the right customers. My plan is to start by selling a lightweight, affordable version to parents of student commuters and beginner road cyclists, while partnering with school cycling clubs to test our device and gather rider feedback. At Wharton, I hope to learn how to refine this business model and bring our safety tool to market.</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Program 2 Essays -->
-        <div class="card" id="essay-card-p2" style="display: none;">
-            <div class="section-title-bar">
-                <h2>Program 2: Innovation and Startup Culture</h2>
-                <span class="version-pill">Prompts &amp; Shared Question 1</span>
-            </div>
-
-            <!-- Question 1 -->
-            <div class="essay-item">
-                <div class="prompt-box">
-                    <div class="prompt-label">
-                        <span>Essay Question 1 · Personal Background, Goals &amp; Program Fit (Shared Prompt)</span>
-                        <span class="limit-badge">150–300 Words (or 60s Video)</span>
-                    </div>
-                    <div class="prompt-text">
-                        1. Tell us what we should know about you beyond your application. What has shaped your interests and goals, and why are you a strong fit for this program? Please respond in one of the following formats:
-                    </div>
-                    <ul class="prompt-options">
-                        <li>Written response (150–300 words)</li>
-                        <li>Video response (up to 60 seconds, publicly accessible link)</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Question 2 -->
-            <div class="essay-item">
-                <div class="prompt-box">
-                    <div class="prompt-label">
-                        <span>Essay Question 2 · Inefficient Product, Business Model, or System</span>
-                        <span class="limit-badge">150–200 Words</span>
-                    </div>
-                    <div class="prompt-text">
-                        2. Identify a product, business model, or system that feels inefficient or outdated. What would you change, and why? (150-200 words)
-                    </div>
                 </div>
             </div>
         </div>
@@ -624,23 +637,57 @@
 
     <!-- ==================== MAIN TAB 2: SELECTED PROGRAMS ==================== -->
     <div class="main-panel" id="main-panel-programs">
-        <!-- Program 1 -->
+        <!-- Program 1: Innovation and Startup Culture -->
         <div class="program-card">
             <div class="program-header">
                 <div>
                     <span class="program-selection-tag">Program 1 · Primary Selection</span>
-                    <div class="program-title">Essentials of Entrepreneurship</div>
+                    <div class="program-title">Innovation and Startup Culture</div>
                 </div>
-                <span class="location-badge">📍 In-Person · 2 Weeks</span>
+                <span class="location-badge">📍 Philadelphia · On Campus · 2 Weeks</span>
             </div>
             <div class="program-meta-grid">
-                <div class="meta-item"><strong>Eligibility</strong>Classes of 2028, 2029, 2030</div>
+                <div class="meta-item"><strong>Eligibility</strong>Grades 9–11 (Classes of 2028, 2029, 2030)</div>
+                <div class="meta-item"><strong>Sessions (2027)</strong>Session 1: Jun 20–Jul 3 · Session 2: Jul 11–Jul 24</div>
+                <div class="meta-item"><strong>Core Topics</strong>Commercial &amp; social innovation, AI tools, venture implementation</div>
+                <div class="meta-item"><strong>Academic Lead</strong>Prof. Tyler Wry (Wharton Management)</div>
+            </div>
+            <div class="program-desc">
+                <p>Set on Wharton’s Philadelphia campus, <em>Innovation and Startup Culture</em> introduces students to the dynamic world of entrepreneurial and venture-focused growth. Through hands-on projects and guided instruction, students explore innovation, venture creation, and the practical use of AI tools as they work together to develop and pitch original startup ideas. Along the way, they strengthen their communication, teamwork, and business model development skills.</p>
+                <p>All participants who successfully complete the program will earn a Wharton Global Youth Certificate of Completion.</p>
+                <div class="outcomes-box">
+                    <h4>By the End of the Program, Students Will Be Able To:</h4>
+                    <ul>
+                        <li>Apply idea generation strategies to identify and develop innovative solutions that create value for both people and the planet.</li>
+                        <li>Evaluate the profit potential of new venture ideas through market research, competitor analysis, and customer discovery.</li>
+                        <li>Design innovative business models and assess product-market fit using industry frameworks and entrepreneurial practices.</li>
+                        <li>Use AI tools to effectively support ideation, collaboration, communication, and venture development.</li>
+                        <li>Collaborate in teams to develop, refine, and deliver a persuasive startup pitch.</li>
+                        <li>Demonstrate strong communication and presentation skills, particularly in pitching venture concepts to an audience.</li>
+                        <li>Explore the practical applications of AI in innovation and entrepreneurship through hands-on activities and case studies.</li>
+                        <li>Experience business education at Wharton, applying academic concepts to real-world startup scenarios.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Program 2: Essentials of Entrepreneurship -->
+        <div class="program-card">
+            <div class="program-header">
+                <div>
+                    <span class="program-selection-tag">Program 2 · Second Selection</span>
+                    <div class="program-title">Essentials of Entrepreneurship</div>
+                </div>
+                <span class="location-badge">📍 Philadelphia · On Campus · 2 Weeks</span>
+            </div>
+            <div class="program-meta-grid">
+                <div class="meta-item"><strong>Eligibility</strong>Grades 9–11 (Classes of 2028, 2029, 2030)</div>
                 <div class="meta-item"><strong>Sessions (2027)</strong>S1: Jun 6–19 · S2: Jun 20–Jul 3 · S3: Jul 11–24 · S4: Jul 25–Aug 7</div>
                 <div class="meta-item"><strong>Core Topics</strong>Venture creation, business development, entrepreneurship</div>
                 <div class="meta-item"><strong>Credential</strong>Wharton Global Youth Certificate of Completion</div>
             </div>
             <div class="program-desc">
-                <p><em>Essentials of Entrepreneurship</em> is an introductory residential program designed for students interested in exploring the foundations of launching a startup. Through interactive lectures, hands-on activities, and team collaboration, students build skills in innovation, marketing, and venture creation. The experience culminates in a final pitch competition, where teams present their startup ideas and receive real-time feedback.</p>
+                <p><em>Essentials of Entrepreneurship</em> is an introductory residential program on Wharton’s Philadelphia campus designed for students interested in exploring the foundations of launching a startup. Through interactive lectures, hands-on activities, and team collaboration, students build skills in innovation, marketing, and venture creation. The experience culminates in a final pitch competition, where teams present their startup ideas and receive real-time feedback.</p>
                 <p>All participants who complete the program will earn a Wharton Global Youth Certificate of Completion.</p>
                 <div class="outcomes-box">
                     <h4>Upon Completion of the Program, Students Will Be Able To:</h4>
@@ -655,40 +702,6 @@
                         <li>Craft a brand identity and marketing narrative by aligning their startup’s purpose, perception, positioning, and promotion into a corporate story.</li>
                         <li>Collaborate with peers to build and manage a functional startup team using group decision-making tools.</li>
                         <li>Develop a professional pitch deck that clearly communicates a problem, solution and business model and present it to a panel of judges for feedback.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <!-- Program 2 -->
-        <div class="program-card">
-            <div class="program-header">
-                <div>
-                    <span class="program-selection-tag">Program 2 · Alternative / Second Selection</span>
-                    <div class="program-title">Innovation and Startup Culture</div>
-                </div>
-                <span class="location-badge">📍 San Francisco · In-Person · 2 Weeks</span>
-            </div>
-            <div class="program-meta-grid">
-                <div class="meta-item"><strong>Eligibility</strong>Classes of 2028, 2029, 2030</div>
-                <div class="meta-item"><strong>Sessions (2027)</strong>Session 1: Jun 20–Jul 3 · Session 2: Jul 11–Jul 24</div>
-                <div class="meta-item"><strong>Core Topics</strong>Commercial &amp; social innovation, AI tools, venture implementation</div>
-                <div class="meta-item"><strong>Academic Lead</strong>Prof. Tyler Wry (Wharton Management)</div>
-            </div>
-            <div class="program-desc">
-                <p>Wharton’s <em>Innovation and Startup Culture</em> residential program introduces students to the dynamic world of entrepreneurial and venture-focused growth. Through hands-on projects and guided instruction, students explore innovation, venture creation, and the practical use of AI tools as they work together to develop and pitch original startup ideas. Along the way, they strengthen their communication, teamwork, and business model development skills.</p>
-                <p>All participants who successfully complete the program will earn a Wharton Global Youth Certificate of Completion.</p>
-                <div class="outcomes-box">
-                    <h4>By the End of the Program, Students Will Be Able To:</h4>
-                    <ul>
-                        <li>Apply idea generation strategies to identify and develop innovative solutions that create value for both people and the planet.</li>
-                        <li>Evaluate the profit potential of new venture ideas through market research, competitor analysis, and customer discovery.</li>
-                        <li>Design innovative business models and assess product-market fit using industry frameworks and entrepreneurial practices.</li>
-                        <li>Use AI tools to effectively support ideation, collaboration, communication, and venture development.</li>
-                        <li>Collaborate in teams to develop, refine, and deliver a persuasive startup pitch.</li>
-                        <li>Demonstrate strong communication and presentation skills, particularly in pitching venture concepts to an audience.</li>
-                        <li>Explore the practical applications of AI in innovation and entrepreneurship through hands-on activities and case studies.</li>
-                        <li>Experience business education at Wharton, applying academic concepts to real-world startup scenarios.</li>
                     </ul>
                 </div>
             </div>

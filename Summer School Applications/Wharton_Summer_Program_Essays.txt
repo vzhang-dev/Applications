@@ -1,0 +1,44 @@
+Wharton Global Youth Summer Program Essays
+Programs:
+- Program 1: Innovation and Startup Culture (Philadelphia, PA · On Campus · 2 Weeks)
+- Program 2: Essentials of Entrepreneurship (Philadelphia, PA · On Campus · 2 Weeks)
+
+================================================================================
+Version 1 (20261221)
+================================================================================
+
+[Essay Question 1 · Shared Prompt (150–300 Words)]
+1. Tell us what we should know about you beyond your application. What has shaped your interests and goals, and why are you a strong fit for this program?
+
+--- Version 1 Draft (315 Words) ---
+When I moved to Silicon Valley for 9th grade, I went to several local AI exhibitions and got curious about what AI tools could do. In January 2026, I found a website called Replit, where I could type in my ideas and generate working web apps. First, I made a strategy game (BattleGrid Commander) and even signed up on a gaming site, hoping to publish it and make money. Next, I made an AP Chinese Exam Review app. My parents encouraged me to email my Chinese teacher; she praised it and asked me to share it with my classmates and keep updating it. I was really into vibe coding until my dad got an $80 bill for the tokens I used.
+
+Things changed during Chinese New Year when a family friend who runs an AI company visited us. When I told him about the $80 bill, he showed me how to use Visual Studio for free with my dad’s Claude account. Over the past year, across California and back in Beijing for 10th grade, I built nine apps, including a bilingual graphing calculator (Formulatory), a study planner (StudentOS), and a visual piano app (SoundSight). Back in Beijing, I also co-founded our school’s Vibe Coding Club. At first, my co-founder and I had different opinions on whether to hold classes online or in person, so we divided the work: he teaches basic coding online, and I run offline meetings on how to turn ideas into apps.
+
+These experiences make me a strong fit for Essentials of Entrepreneurship. Even though I built nine apps, very few people outside my school use them, so I want to learn how to research markets and turn ideas into real businesses. Because this program is team-based, I can also work well with different teammates and use vibe coding to help my Wharton group build a working demo for our final pitch.
+
+
+[Essay Question 2 · Essentials of Entrepreneurship (150–200 Words)]
+2. What cause are you passionate about, and how would you address it through entrepreneurship? (150-200 words)
+
+--- Version 1 Draft (212 Words) ---
+A cause I care deeply about is road safety for two-wheel riders. In both Beijing and California, I see students and delivery workers riding bicycles and e-bikes every day alongside fast traffic. On windy days or downhill roads, sudden crosswinds can easily knock a bike off balance, and most riders do not realize how much they are leaning until they crash.
+
+To address this, I teamed up with students from other classes for the Conrad Challenge to build StablAir X. It is a small sensor box on a bicycle that tracks wind speed, bike speed, and tilt angle, flashing warning lights when the bike leans past 8 degrees or when the wind gets too strong.
+
+Through entrepreneurship, I want to get StablAir X onto real bikes rather than leaving it as a science project. Working on our business plan taught me that casual city riders ride too slowly to need it, so we must focus on the right customers. My plan is to start by selling a lightweight, affordable version to parents of student commuters and beginner road cyclists, while partnering with school cycling clubs to test our device and gather rider feedback. At Wharton, I hope to learn how to refine this business model and bring our safety tool to market.
+
+
+[Essay Question 2 · Innovation and Startup Culture (150–200 Words)]
+2. Identify a product, business model, or system that feels inefficient or outdated. What would you change, and why? (150-200 words)
+
+
+================================================================================
+Version 2 (Final - Essay Question 1 · Innovation and Startup Culture) (297 Words)
+================================================================================
+
+Nothing excites me more than noticing a problem around me and turning an idea in my head into a real tool that fixes it. Last year in Silicon Valley, after discovering AI-assisted "vibe coding" and learning Visual Studio, I started turning ideas into working websites. When classmates struggled with AP Chinese, I built an interactive review site my teacher used in class. After moving back to Beijing for 10th grade, I kept noticing things classmates needed and built nine more projects, including Formulatory.site to explain formulas from math and science to economics and CS in English and Chinese, AP Vocab for test prep, and SoundSight, which turns piano notes into light patterns so people with hearing loss can "see" music.
+
+Wanting more students to build their own ideas, I co-founded my school’s Vibe Coding Club. Many classmates hesitated at first, thinking coding was too hard. To convince them, I showed live demos of my sites and how quickly an idea on paper could become a working tool. Once they joined, my co-founder and I planned our curriculum and weekly activities together: he leads online sessions on coding basics, while I run in-person workshops where members pick a daily problem, sketch how their site should look, and test each other’s projects.
+
+Having gone to high school in Silicon Valley and Beijing, I have seen how differently students in the US and China study, use apps, and solve problems. Now, I want to promote my projects to more users outside my school and make them truly successful. Innovation and Startup Culture will teach me how to find out what users want, study competitors, and turn a project into a real business, while I use vibe coding to help my Wharton team build a working demo for our final pitch.
