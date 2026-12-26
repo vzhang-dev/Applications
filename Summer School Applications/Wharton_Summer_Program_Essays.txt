@@ -34,10 +34,10 @@ Through entrepreneurship, I want to get StablAir X onto real bikes rather than l
 
 
 ================================================================================
-Version 2 (Final - Essay Question 1 · Innovation and Startup Culture) (297 Words)
+Version 2 (Final - Essay Question 1 · Innovation and Startup Culture) (290 Words)
 ================================================================================
 
-Nothing excites me more than noticing a problem around me and turning an idea in my head into a real tool that fixes it. Last year in Silicon Valley, after discovering AI-assisted "vibe coding" and learning Visual Studio, I started turning ideas into working websites. When classmates struggled with AP Chinese, I built an interactive review site my teacher used in class. After moving back to Beijing for 10th grade, I kept noticing things classmates needed and built nine more projects, including Formulatory.site to explain formulas from math and science to economics and CS in English and Chinese, AP Vocab for test prep, and SoundSight, which turns piano notes into light patterns so people with hearing loss can "see" music.
+Nothing excites me more than spotting an everyday problem and building a real tool to fix it. Last year in Silicon Valley, after discovering AI-assisted "vibe coding" and learning Visual Studio, I started turning ideas into working websites. When classmates struggled with AP Chinese, I built an interactive review site my teacher used in class. After moving back to Beijing for 10th grade, I kept noticing things classmates needed and built nine more projects, including Formulatory.site to explain formulas from math and science to economics and CS in English and Chinese, AP Vocab for test prep, and SoundSight, which turns piano notes into light patterns so people with hearing loss can "see" music.
 
 Wanting more students to build their own ideas, I co-founded my school’s Vibe Coding Club. Many classmates hesitated at first, thinking coding was too hard. To convince them, I showed live demos of my sites and how quickly an idea on paper could become a working tool. Once they joined, my co-founder and I planned our curriculum and weekly activities together: he leads online sessions on coding basics, while I run in-person workshops where members pick a daily problem, sketch how their site should look, and test each other’s projects.
 
